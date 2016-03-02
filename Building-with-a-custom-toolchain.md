@@ -267,7 +267,7 @@ filegroup(
 
 ##Writing the CROSSTOOL
 
-Bazel gets most of its information about the C/C++ toolchain from a file called CROSSTOOL. [A comment on #59](https://github.com/bazelbuild/bazel/issues/59#issuecomment-172869964) has pointers to the existing documentation; the bug is about documenting it better.
+Bazel gets most of its information about the C/C++ toolchain from a file called [CROSSTOOL](https://github.com/bazelbuild/bazel/wiki/About-the-CROSSTOOL).
 
 The `cpu` value for the toolchain is completely arbitrary. It shows up in a few other places, but Bazel doesn't really care what it is. For this Linaro toolchain, the convention is armeabi-v7a.
 
