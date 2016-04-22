@@ -64,7 +64,7 @@ my-program.runfiles/
     gov_nyc/
         phonebook/
             year2007.csv
-``
+```
 
 This way, everyone can access runfiles via the path `../gov_nyc/` and it will work whether gov_nyc is the "main" repository or an external repository.
 
