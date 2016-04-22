@@ -83,4 +83,30 @@ my-program.runfiles/
             year2007.csv
 ```
 
-Let us know if you have any questions or issues about this.
+h1. Incompatibility with no workspace name
+
+This change means that all repositories, including the local one, must have a workspace name. If one is not provided in the WORKSPACE file, the name `__main__` will be used instead.  
+
+If you are currently not setting a workspace name, your binary might be looking for runfiles in a now-nonexistent location: directly under the `.runfiles` directory.
+
+Previous structure with no workspace name provided:
+
+```
+x.runfiles/
+    foo
+```
+
+New structure:
+
+```
+x.runfiles/
+    __main__/
+        foo
+```
+
+Thus, to make your binaries work, you should:
+
+1. Set a workspace name in your WORKSPACE file (`workspace(name = "com_example_whatever")`).
+2. Update the paths your binaries use to access runfiles from `foo` to `com_example_whatever/foo`.
+
+Let us know if you have any questions or issues about these changes.
