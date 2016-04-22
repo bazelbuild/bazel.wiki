@@ -12,7 +12,7 @@ cc_binary(
 
 then your program should access `year2007.csv` during runtime via the path `../gov_nyc/phonebook/year2007.csv`.
 
-h1. Migrating your code
+# Migrating your code
 
 Before this change, your code would access `year2007.csv` using the path `external/gov_nyc/phonebook/year2007.csv`, not `../gov_nyc/phonebook/year2007.csv`, so it will have to be modified to look in the new location.  To make this change easier, Bazel is making runfiles available in both locations (`external/gov_nyc` and `../gov_nyc`) for Bazel 0.2.3.  Please use the `../_repository-name_` syntax going forward and ensure that your existing code uses it by trying building with the `--nolegacy_external_runfiles` flag:
 
@@ -24,7 +24,7 @@ Then test to make sure the end product still works.
 
 In 0.2.4, `--nolegacy_external_runfiles` will become the default (you will still be able to specify `--legacy_external_runfiles` to get the old behavior), then in the next release the option will be removed.
 
-h1. Why this is happening
+# Why this is happening
 
 Basically, this change makes it much easier to use runfiles from external repositories.
 
@@ -83,7 +83,7 @@ my-program.runfiles/
             year2007.csv
 ```
 
-h1. Incompatibility with no workspace name
+# Incompatibility with no workspace name
 
 This change means that all repositories, including the local one, must have a workspace name. If one is not provided in the WORKSPACE file, the name `__main__` will be used instead.  
 
