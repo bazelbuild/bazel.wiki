@@ -401,7 +401,7 @@ toolchain {
   linker_flag: "-Wl,--build-id=md5"
   linker_flag: "-Wl,--hash-style=gnu"
 
-    compilation_mode_flags {
+  compilation_mode_flags {
     mode: DBG
     # Enable debug symbols.
     compiler_flag: "-g"
