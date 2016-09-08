@@ -435,23 +435,20 @@ toolchain {
 
 The BUILD file next to the CROSSTOOL is what ties everything together. The semantics of what files go where is a bit confusing, so it often involves some trial and error. In particular, which compiler tools call which other ones can be surprising. Here's what my tools/arm_compiler/BUILD looks like:
 ```python
-# This is the entry point for --crosstool_top.  Toolchains are found
-# by lopping off the name of --crosstool_top and searching for
-# 'cc-compiler-${CPU}' in this BUILD file, where CPU is the target CPU
-# specified in --cpu.
+# This is the entry point for --crosstool_top.
 #
-# This file group should include
-#   * all cc_toolchain targets supported
-#   * all file groups that said cc_toolchain might refer to,
-# including the default_grte_top setting in the CROSSTOOL
-# protobuf.
-filegroup(
+# The cc_toolchain rule used is found by:
+#
+# 1. Finding the appropriate toolchain in the CROSSTOOL file based on the --cpu
+#    and --compiler command line flags (if they exist, otherwise using the
+#    "default_target_cpu" / "default_toolchain" fields in the CROSSTOOL file)
+# 2. Concatenating the "target_cpu" and "compiler" fields of the toolchain in
+#    use and using that as a key in the map in the "toolchains" attribute
+cc_toolchain_suite(
   name = 'toolchain',
-  srcs = [
-    ':cc-compiler-armeabi-v7a',
-    '@linaro_linux_gcc_4.9_repo//:compiler_components',
-    ':linaro_linux_all_files',
-  ],
+  toolchains = {
+    'armeabi-v7a|clang': ':cc-compiler-armeabi-v7a',
+  },
 )
 
 filegroup(
