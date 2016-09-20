@@ -6,21 +6,6 @@ This example will be using precompiled GCC 4.9 from Linaro along with Clang as t
 
 From experience getting several toolchains to work both with Bazel and other build systems, each one is different. The GCC (or Clang) version, configuration, and any patches can all affect how the toolchain finds the rest of itself, and calling it under Bazel can complicate that process. There are notes throughout on common places which will need to be modified, but how they have to be modified requires experimentation with the exact toolchain you want to use. At the end are some [debugging tips](#debugging-tips).
 
-TODO(Brian): Put a completed copy of this example up somewhere.
-
-##Creating the tarball
-
-The easiest file format to work with in Bazel is gzip-compressed tarballs.
-The Linaro toolchain is distributed as [a .tar.xz file](https://releases.linaro.org/15.05/components/toolchain/binaries/arm-linux-gnueabihf/gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf.tar.xz) however, which means it has to be recompressed.
-The Linaro tarball also triggers [#574](https://github.com/bazelbuild/bazel/issues/574). I've found symlinks to be a good workaround for that bug.
-Here's the commands I used to create a usable tarball:
-```console
-$ wget https://releases.linaro.org/15.05/components/toolchain/binaries/arm-linux-gnueabihf/gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf.tar.xz
-$ tar xf gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf.tar.xz
-# TODO(Brian): Figure out which files needed to get replaced.
-$ tar caf gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf.tar.gz gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf
-```
-
 ##Writing the BUILD file for the new repository
 
 The compiler is going to be part of a separate repository. This means it needs a BUILD file.
@@ -112,14 +97,13 @@ filegroup(
 )
 ```
 
-I saved that file as `compilers/linaro_linux_gcc_4.9.BUILD` under by workspace and then added this fragment to the WORKSPACE file to use it:
+I saved that file as `compilers/linaro_linux_gcc_4.9.BUILD` under my workspace and then added this fragment to the WORKSPACE file to use it:
 ```python
 new_http_archive(
-  name = 'linaro_linux_gcc_4.9_repo',
+  name = 'linaroLinuxGcc49Repo',
   build_file = 'compilers/linaro_linux_gcc_4.9.BUILD',
-  sha256 = '25e97bcb0af4fd7cd626d5bb1b303c7d2cb13acf2474e335e3d431d1a53fbb52',
-  # TODO(Brian): Put the file somewhere people can download it.
-  url = 'http://localhost:8000/gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf.tar.gz',
+  url = 'https://releases.linaro.org/15.05/components/toolchain/binaries/arm-linux-gnueabihf/gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf.tar.xz',
+  strip_prefix = 'gcc-linaro-4.9-2015.05-x86_64_arm-linux-gnueabihf',
 )
 ```
 
@@ -132,9 +116,9 @@ Here's the wrapper script I have for gcc, which is saved as `tools/arm_compiler/
 ```bash
 #!/bin/bash --norc
 
-PATH="external/linaro_linux_gcc_4.9_repo/libexec/gcc/arm-linux-gnueabihf/4.9.3:$PATH" \
+PATH="external/linaroLinuxGcc49Repo/libexec/gcc/arm-linux-gnueabihf/4.9.3:$PATH" \
 	exec \
-	external/linaro_linux_gcc_4.9_repo/bin/arm-linux-gnueabihf-gcc \
+	external/linaroLinuxGcc49Repo/bin/arm-linux-gnueabihf-gcc \
 	"$@"
 ```
 The way I convinced clang to use the correct assembler and linker is by putting them as binaries next to the clang binary itself. This means a separate folder with the clang wrapper script and symlinks (without the target triple on the beginning) to the as and ld wrapper scripts. Here's `tools/arm_compiler/linaro_linux_gcc/clang_bin/clang`:
@@ -149,7 +133,7 @@ Here's the wrapper script for nm, saved as `tools/arm_compiler/linaro_linux_gcc/
 #!/bin/bash --norc
 
 exec -a arm-linux-gnueabihf-nm \
-	external/linaro_linux_gcc_4.9_repo/bin/arm-linux-gnueabihf-nm \
+	external/linaroLinuxGcc49Repo/bin/arm-linux-gnueabihf-nm \
 	"$@"
 ```
 ar, as, cpp, gcov, ld, objcopy, objdump, and strip all have wrapper scripts very similar to the nm one.
@@ -163,7 +147,7 @@ package(default_visibility = ['//tools/arm_compiler:__pkg__'])
 filegroup(
   name = 'gcc',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:gcc',
+    '@linaroLinuxGcc49Repo//:gcc',
     'arm-linux-gnueabihf-gcc',
   ],
 )
@@ -171,7 +155,7 @@ filegroup(
 filegroup(
   name = 'ar',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:ar',
+    '@linaroLinuxGcc49Repo//:ar',
     'arm-linux-gnueabihf-ar',
   ],
 )
@@ -179,7 +163,7 @@ filegroup(
 filegroup(
   name = 'ld',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:ld',
+    '@linaroLinuxGcc49Repo//:ld',
     'arm-linux-gnueabihf-ld',
   ],
 )
@@ -187,7 +171,7 @@ filegroup(
 filegroup(
   name = 'nm',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:nm',
+    '@linaroLinuxGcc49Repo//:nm',
     'arm-linux-gnueabihf-nm',
   ],
 )
@@ -195,7 +179,7 @@ filegroup(
 filegroup(
   name = 'objcopy',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:objcopy',
+    '@linaroLinuxGcc49Repo//:objcopy',
     'arm-linux-gnueabihf-objcopy',
   ],
 )
@@ -203,7 +187,7 @@ filegroup(
 filegroup(
   name = 'objdump',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:objdump',
+    '@linaroLinuxGcc49Repo//:objdump',
     'arm-linux-gnueabihf-objdump',
   ],
 )
@@ -211,7 +195,7 @@ filegroup(
 filegroup(
   name = 'strip',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:strip',
+    '@linaroLinuxGcc49Repo//:strip',
     'arm-linux-gnueabihf-strip',
   ],
 )
@@ -219,7 +203,7 @@ filegroup(
 filegroup(
   name = 'as',
   srcs = [
-    '@linaro_linux_gcc_4.9_repo//:as',
+    '@linaroLinuxGcc49Repo//:as',
     'arm-linux-gnueabihf-as',
   ],
 )
@@ -315,50 +299,50 @@ toolchain {
 
   compiler_flag: "-target"
   compiler_flag: "armv7a-arm-linux-gnueabif"
-  compiler_flag: "--sysroot=external/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/libc"
+  compiler_flag: "--sysroot=external/linaroLinuxGcc49Repo/arm-linux-gnueabihf/libc"
   compiler_flag: "-mfloat-abi=hard"
 
   compiler_flag: "-nostdinc"
   compiler_flag: "-isystem"
   compiler_flag: "/usr/lib/clang/3.6/include"
   compiler_flag: "-isystem"
-  compiler_flag: "external/linaro_linux_gcc_4.9_repo/lib/gcc/arm-linux-gnueabihf/4.9.3/include"
+  compiler_flag: "external/linaroLinuxGcc49Repo/lib/gcc/arm-linux-gnueabihf/4.9.3/include"
   compiler_flag: "-isystem"
-  compiler_flag: "external/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/libc/usr/include"
+  compiler_flag: "external/linaroLinuxGcc49Repo/arm-linux-gnueabihf/libc/usr/include"
   compiler_flag: "-isystem"
-  compiler_flag: "external/linaro_linux_gcc_4.9_repo/lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
+  compiler_flag: "external/linaroLinuxGcc49Repo/lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
   compiler_flag: "-isystem"
-  compiler_flag: "external/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/libc/usr/include"
+  compiler_flag: "external/linaroLinuxGcc49Repo/arm-linux-gnueabihf/libc/usr/include"
   cxx_flag: "-isystem"
-  cxx_flag: "external/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/include/c++/4.9.3/arm-linux-gnueabihf"
+  cxx_flag: "external/linaroLinuxGcc49Repo/arm-linux-gnueabihf/include/c++/4.9.3/arm-linux-gnueabihf"
   cxx_flag: "-isystem"
-  cxx_flag: "external/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/include/c++/4.9.3"
+  cxx_flag: "external/linaroLinuxGcc49Repo/arm-linux-gnueabihf/include/c++/4.9.3"
   cxx_flag: "-isystem"
-  cxx_flag: "external/linaro_linux_gcc_4.9_repo/include/c++/4.9.3/arm-linux-gnueabihf"
+  cxx_flag: "external/linaroLinuxGcc49Repo/include/c++/4.9.3/arm-linux-gnueabihf"
   cxx_flag: "-isystem"
-  cxx_flag: "external/linaro_linux_gcc_4.9_repo/include/c++/4.9.3"
+  cxx_flag: "external/linaroLinuxGcc49Repo/include/c++/4.9.3"
 
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//include"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//arm-linux-gnueabihf/libc/usr/include"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//arm-linux-gnueabihf/libc/usr/lib/include"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//arm-linux-gnueabihf/libc/lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//include/c++/4.9.3"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//arm-linux-gnueabihf/libc/lib/gcc/arm-linux-gnueabihf/4.9.3/include"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//arm-linux-gnueabihf/libc/lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//lib/gcc/arm-linux-gnueabihf/4.9.3/include"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
-  cxx_builtin_include_directory: "%package(@linaro_linux_gcc_4.9_repo)%//arm-linux-gnueabihf/include)%/c++/4.9.3"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//include"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//arm-linux-gnueabihf/libc/usr/include"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//arm-linux-gnueabihf/libc/usr/lib/include"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//arm-linux-gnueabihf/libc/lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//include/c++/4.9.3"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//arm-linux-gnueabihf/libc/lib/gcc/arm-linux-gnueabihf/4.9.3/include"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//arm-linux-gnueabihf/libc/lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//lib/gcc/arm-linux-gnueabihf/4.9.3/include"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//lib/gcc/arm-linux-gnueabihf/4.9.3/include-fixed"
+  cxx_builtin_include_directory: "%package(@linaroLinuxGcc49Repo)%//arm-linux-gnueabihf/include)%/c++/4.9.3"
   cxx_builtin_include_directory: '/usr/lib/clang/3.6/include'
 
   linker_flag: "-target"
   linker_flag: "armv7a-arm-linux-gnueabif"
-  linker_flag: "--sysroot=external/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/libc"
+  linker_flag: "--sysroot=external/linaroLinuxGcc49Repo/arm-linux-gnueabihf/libc"
   linker_flag: "-lstdc++"
   linker_flag: "-Ltools/arm_compiler/linaro_linux_gcc/clang_more_libs"
-  linker_flag: "-Lexternal/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/lib"
-  linker_flag: "-Lexternal/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/libc/lib"
-  linker_flag: "-Lexternal/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/libc/usr/lib"
-  linker_flag: "-Bexternal/linaro_linux_gcc_4.9_repo/arm-linux-gnueabihf/bin"
+  linker_flag: "-Lexternal/linaroLinuxGcc49Repo/arm-linux-gnueabihf/lib"
+  linker_flag: "-Lexternal/linaroLinuxGcc49Repo/arm-linux-gnueabihf/libc/lib"
+  linker_flag: "-Lexternal/linaroLinuxGcc49Repo/arm-linux-gnueabihf/libc/usr/lib"
+  linker_flag: "-Bexternal/linaroLinuxGcc49Repo/arm-linux-gnueabihf/bin"
   linker_flag: "-Wl,--dynamic-linker=/lib/ld-linux-armhf.so.3"
 
   # Anticipated future default.
@@ -456,7 +440,7 @@ filegroup(
   srcs = [
     '//tools/arm_compiler/linaro_linux_gcc:clang-symlinks',
     '//tools/arm_compiler/linaro_linux_gcc:tool-wrappers',
-    '@linaro_linux_gcc_4.9_repo//:compiler_pieces',
+    '@linaroLinuxGcc49Repo//:compiler_pieces',
   ],
 )
 
@@ -468,7 +452,7 @@ filegroup(
     '//tools/arm_compiler/linaro_linux_gcc:ar',
     '//tools/arm_compiler/linaro_linux_gcc:clang-ld',
     '//tools/arm_compiler/linaro_linux_gcc:clang',
-    '@linaro_linux_gcc_4.9_repo//:compiler_pieces',
+    '@linaroLinuxGcc49Repo//:compiler_pieces',
   ],
 )
 
