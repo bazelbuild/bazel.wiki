@@ -6,6 +6,8 @@ This example will be using precompiled GCC 4.9 from Linaro along with Clang as t
 
 From experience getting several toolchains to work both with Bazel and other build systems, each one is different. The GCC (or Clang) version, configuration, and any patches can all affect how the toolchain finds the rest of itself, and calling it under Bazel can complicate that process. There are notes throughout on common places which will need to be modified, but how they have to be modified requires experimentation with the exact toolchain you want to use. At the end are some [debugging tips](#debugging-tips).
 
+Here is a complete [sample project](https://github.com/bazelbuild/bazel/tree/master/src/test/shell/bazel/testdata/bazel_toolchain_test_data) and its [testing script](https://github.com/bazelbuild/bazel/blob/master/src/test/shell/bazel/bazel_toolchain_test.sh).
+
 ##Writing the BUILD file for the new repository
 
 The compiler is going to be part of a separate repository. This means it needs a BUILD file.
