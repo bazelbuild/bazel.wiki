@@ -1,5 +1,3 @@
-# Installing Bazel on CentOS 6.7
-
 Bazel is tested to be able to compile on CentOS 6.7 using the docker image produced by [this docker file](https://github.com/bazelbuild/bazel/blob/master/tools/cpp/test/Dockerfile.centos6.7).
 The C++ compiler shipped with CentOS 6.7 is too old to compile Bazel, so the trick is simply to use [a newer one](http://people.centos.org/tru/devtools-2/devtools-2.repo):
 
