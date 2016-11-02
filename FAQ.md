@@ -7,7 +7,7 @@
 <a name="q1"/>
 ## 1. How do I use Bazel for C++ cross-compilation or with specific C++ compilers?
 
-You can make a custom CROSSTOOL file.
+You can make [[a custom CROSSTOOL file|Building-with-a-custom-toolchain]].
 
 <a name="q2"/>
 ## 2. How to compile Bazel on CentOS 6.x?
