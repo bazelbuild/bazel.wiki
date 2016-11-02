@@ -1,4 +1,4 @@
-# Frequently asked questions.
+# Frequently asked questions
 
 1. [How do I use Bazel for C++ cross-compilation or with specific C++ compilers?](#q1)
 2. [How to compile Bazel on CentOS 6.x?](#q2)
