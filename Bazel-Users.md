@@ -13,6 +13,10 @@ Ascend is a Palo Alto startup that offers solutions for large data sets analysis
 
 Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went (https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
 
+### [Compass](https://www.compass.com)
+
+Compass is a tech-driven real estate platform. With an elite team of real estate, technology and business professionals, we aim to be the best and most trusted source for home seekers.
+
 ### [Databricks](https://databricks.com)
 
 Databricks provides cloud-based integrated workspaces based on Apache Spark™.
