@@ -58,6 +58,10 @@ A Java code generator that allows you to create a builder by writing one functio
 
 Copybara is a tool for transforming and moving code between repositories.
 
+### [Deepmind Lab](https://github.com/deepmind/lab)
+
+A customisable 3D platform for agent-based AI research.
+
 ### [Error Prone](https://github.com/google/error-prone)
 
 Catches common Java mistakes as compile-time errors. (Migration to Bazel is in progress.)
@@ -65,6 +69,14 @@ Catches common Java mistakes as compile-time errors. (Migration to Bazel is in p
 ### [FFruit](https://gitlab.com/perezd/ffruit/)
 
 FFruit is a free & open source Android application to the popular service [Falling Fruit](https://fallingfruit.org).
+
+### [Gerrit Code Review](https://gerritcodereview.com)
+
+Gerrit is a code review and project management tool for Git based projects.
+
+### [Gitiles](https://gerrit.googlesource.com/gitiles/)
+
+Gitiles is a simple repository browser for Git repositories, built on JGit.
 
 ### [GRPC](http://www.grpc.io)
 A language-and-platform-neutral remote procedure call system. (Bazel is a supported, although not primary, build system.)
@@ -85,6 +97,10 @@ An elegant, formally-specified config generation language for JSON. (Bazel is a 
 
 An ecosystem for building tools that work with code.
 
+### [Nomulus](https://github.com/google/nomulus)
+
+Top-level domain name registry service on Google App Engine.
+
 ### [PetitParser for Java](https://github.com/petitparser/java-petitparser)
 
 Grammars for programming languages are traditionally specified statically. They are hard to compose and reuse due to ambiguities that inevitably arise. PetitParser combines ideas from scannnerless parsing, parser combinators, parsing expression grammars and packrat parsers to model grammars and parsers
@@ -101,6 +117,12 @@ A collection of C++/Java opensource projects with BUILD files so they can be bui
 ### [Turbo Santa](https://github.com/turbo-santa/turbo-santa-common)
 
 A platform-independent GameBoy emulator.
+
+
+### [Wycheproof](https://github.com/google/wycheproof)
+
+Project Wycheproof tests crypto libraries against known attacks.
+
 
 ### [XIOSim](https://github.com/s-kanev/XIOSim)
 
