@@ -7,7 +7,7 @@ If your company uses Bazel, please update this wiki page with your company name,
 
 Ascend is a Palo Alto startup that offers solutions for large data sets analysis. Their motto is _Big data is hard. We make it easy_.
 
-### [Beeswax](https://www.beeswax.com/) (_in their own words_)
+### [Beeswax](https://www.beeswax.com/)
 
 "_Beeswax is a New York based startup that provides real time bidding as service. Bazel powers their Jenkins based continuous integration and deployment framework. Beeswax loves Bazel because it is blazingly fast, correct and well supported across many languages and platforms._"
 
