@@ -54,6 +54,10 @@ If your project uses Bazel, please update this wiki page with your project name,
 
 A Java code generator that allows you to create a builder by writing one function.
 
+### [Copybara](https://github.com/google/copybara)
+
+Copybara is a tool for transforming and moving code between repositories.
+
 ### [Error Prone](https://github.com/google/error-prone)
 
 Catches common Java mistakes as compile-time errors. (Migration to Bazel is in progress.)
