@@ -13,7 +13,7 @@ Ascend is a Palo Alto startup that offers solutions for large data sets analysis
 
 ### [Braintree](https://www.braintreepayments.com)
 
-Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went (https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
+Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went](https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
 
 ### [Compass](https://www.compass.com)
 
