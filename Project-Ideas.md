@@ -1,0 +1,33 @@
+This page list a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Please [get in touch with us](https://groups.google.com/forum/#!forum/bazel-discuss) or contact directly a mentor!
+
+
+## Code completion for .bzl files
+
+* **Description**: Standalone binary that provides code completion for [Skylark files](https://bazel.build/versions/master/docs/skylark/concepts.html) (.bzl). Input of the binary is a .bzl file and a location. Output is a list of possible completions. The main use-case is to provide completions for editors and IDEs.
+* **Knowledge prerequisite**: Experience with Java or Go. Some knowledge of Python is a plus. Some familiarity with the concept of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
+* **Mentor**: laurentlb (at google.com)
+
+## Refactoring tools for .bzl files
+
+* **Description**: Standalone binary able to do code transformations on [Skylark files](https://bazel.build/versions/master/docs/skylark/concepts.html) (.bzl). We can for example build an equivalent of [go fix](https://golang.org/cmd/fix/) (automatically update old source files to use the new API). We can also build a tool to do custom transformations (e.g. rename symbol `foo` to `bar` in a file). This can be used on the command-line, for large changes across a code base, as well as integrated in editors and IDEs.
+* **Knowledge prerequisite**: Experience with Go. Some knowledge of Python is a plus. Some familiarity with the concept of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
+* **Mentor**: laurentlb (at google.com)
+
+## Improved visualization of `bazel query`
+
+* **Background**: [bazel query] is used to query the dependency graph of your build. It is possible to render the graph in an image ([see this blog post](https://www.kchodorow.com/blog/2015/04/24/have-you-ever-looked-at-your-build-i-mean-really-looked-at-your-build/)), but it's a bit limited. In particular, this is not useful for larger graphs.
+* **Description**: We could build a graphical and/or interactive visualization of the graph. The goal is to provide a representation of the dependency graph, that is useful even for larger graphs. Ideally, this should be cross-platform.
+* **Knowledge prerequisite**: Experience with Java. Knowledge of graph algorithms. Experience with UI development.
+* **Mentor**: laurentlb (at google.com)
+
+## Support more languages
+
+* **Description**: One of the goals of Bazel is to support many languages. It would be great to have a first-class support of new languages and make sure they can mix together (e.g. compile C# and F# together, or use C from OCaml).
+* **Knowledge prerequisite**: Familiarity with other languages, their compilation model and their best practices.
+* **Mentor**: laurentlb (at google.com)
+
+## Implement IDE integration
+
+* **Description**: Bazel has the API for integrating with IDEs (https://bazel.build/blog/2016/06/10/ide-support.html), and integration with some IDEs is already implemented (http://ij.bazel.build/, http://tulsi.bazel.build/, https://github.com/bazelbuild/e4b). But we need more! One commonly asked for integration is with Visual Studio, also Eclipse plugin needs some work.
+* **Knowledge prerequisite**: Familiarity with one IDE and its plugin model.
+* **Mentor**: dslomov (at google.com)
