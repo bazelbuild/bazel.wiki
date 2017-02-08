@@ -24,7 +24,7 @@ This page list a few project ideas, but we are open to new proposals you might h
 
 * **Description**: One of the goals of Bazel is to support many languages. It would be great to have a first-class support of new languages and make sure they can mix together (e.g. compile C# and F# together, or use C from OCaml).
 * **Knowledge prerequisite**: Familiarity with other languages, their compilation model and their best practices.
-* **Mentor**: laurentlb (at google.com)
+* **Mentor**: laurentlb (at google.com), dslomov (at google.com)
 
 ## Implement IDE integration
 
