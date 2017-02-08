@@ -1,4 +1,4 @@
-This page list a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Please [get in touch with us](https://groups.google.com/forum/#!forum/bazel-discuss) or contact directly a mentor!
+This page list a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Please [get in touch with us](https://groups.google.com/forum/#!forum/bazel-discuss) or contact a mentor directly!
 
 
 ## Code completion for .bzl files
