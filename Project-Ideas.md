@@ -30,4 +30,4 @@ This page list a few project ideas, but we are open to new proposals you might h
 
 * **Description**: Bazel has the API for integrating with IDEs (https://bazel.build/blog/2016/06/10/ide-support.html), and integration with some IDEs is already implemented (http://ij.bazel.build/, http://tulsi.bazel.build/, https://github.com/bazelbuild/e4b). But we need more! One commonly asked for integration is with Visual Studio, also Eclipse plugin needs some work.
 * **Knowledge prerequisite**: Familiarity with one IDE and its plugin model.
-* **Mentor**: dslomov (at google.com)
+* **Mentor**: dslomov (at google.com), dmarting (at google.com)
