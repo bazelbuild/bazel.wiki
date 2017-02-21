@@ -39,6 +39,10 @@ Makani, now a Google subsidiary, develops energy kites and uses Bazel to build t
 
 Peloton Technology is an automated vehicle technology company that tackles truck accidents and fuel use. They use Bazel to _enable reliable builds for automotive safety systems_.
 
+### [Pinterest](https://www.pinterest.com/)
+
+Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
+
 ### [Stripe](https://stripe.com)
 
 Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
