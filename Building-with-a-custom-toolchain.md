@@ -487,6 +487,8 @@ cc_toolchain(
 
 Building with this new toolchain looks like `bazel build --crosstool_top=//tools/arm_compiler:toolchain --cpu=armeabi-v7a`. You can differentiate between multiple toolchains for the same target using --compiler=.
 
+The toolchain for tools that are built and executed during the compilation is set by `--host_crosstool_top`.
+
 TODO(Brian): Actually try this example as-is without any tweaks.
 
 ##Debugging tips
