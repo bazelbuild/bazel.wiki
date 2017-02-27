@@ -48,7 +48,7 @@ Peloton Technology is an automated vehicle technology company that tackles truck
 Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
 
 ### [Redfin](https://redfin.com/)
-Redfin is a full-service, modern real-estate brokerage with local agents. They use Bazel to build and deploy the website and various backend services.
+Redfin is a next-generation real-estate brokerage with full-service local agents. They use Bazel to build and deploy the website and various backend services.
 
 ### [Stripe](https://stripe.com)
 
