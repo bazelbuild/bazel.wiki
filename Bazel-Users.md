@@ -69,6 +69,10 @@ A Java code generator that allows you to create a builder by writing one functio
 
 Copybara is a tool for transforming and moving code between repositories.
 
+### [Dagger](https://google.github.io/dagger/)
+
+Dagger is a fully static, compile-time dependency injection framework for both Java and Android.
+
 ### [Deepmind Lab](https://github.com/deepmind/lab)
 
 A customisable 3D platform for agent-based AI research.
