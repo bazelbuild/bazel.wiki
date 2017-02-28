@@ -32,3 +32,9 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 * **Description**: Bazel has the API for integrating with IDEs (https://bazel.build/blog/2016/06/10/ide-support.html), and integration with some IDEs is already implemented (http://ij.bazel.build/, http://tulsi.bazel.build/, https://github.com/bazelbuild/e4b). But we need more! One commonly asked for integration is with Visual Studio, also Eclipse plugin needs some work.
 * **Knowledge prerequisite**: Familiarity with one IDE and its plugin model.
 * **Mentor**: dslomov (at google.com), dmarting (at google.com)
+
+## Dynamic thread pool sizing
+
+* **Description**: Bazel uses multiple threads to parallelize and speed up builds. Currently, the number of threads is static and set via a command line flag. This project should explore options to dynamically and adaptively set the number of threads depending on the workload, hardware, etc.
+* **Knowledge prerequisite**: Benchmarking, Profiling, Performance Engineering
+* **Mentor**: buchgr  (at google.com)
