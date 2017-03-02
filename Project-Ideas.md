@@ -1,6 +1,6 @@
 This page list a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Please [get in touch with us](https://groups.google.com/forum/#!forum/bazel-discuss) or contact a mentor directly!
 
-_Note: All descriptions below assume some familiarity with Bazel. We encourage you to first read the documentation on our website ([bazel.build](https://bazel.build)) and try Bazel on a small project._
+_Note: All descriptions below assume some familiarity with Bazel. We encourage you to first read the documentation on our website ([bazel.build](https://bazel.build)) and try Bazel on a small project. Additionally, we collected a list of [easy to fix bugs](https://github.com/bazelbuild/bazel/labels/Low%20Hanging%20Fruits) that would make for a good first [contribution](https://bazel.build/contributing.html) to bazel!_
 
 ## Code completion for .bzl files
 
