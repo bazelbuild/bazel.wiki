@@ -37,4 +37,4 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 
 * **Description**: Bazel uses multiple threads to parallelize and speed up builds. Currently, the number of threads is static and set via a command line flag. This project should explore options to dynamically and adaptively set the number of threads depending on the workload, hardware, etc.
 * **Knowledge prerequisite**: Benchmarking, Profiling, Performance Engineering
-* **Mentor**: buchgr  (at google.com)
+* **Mentor**: buchgr (at google.com), philwo (at google.com)
