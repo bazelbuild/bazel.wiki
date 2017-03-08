@@ -4,13 +4,13 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 
 ## Code completion for .bzl files
 
-* **Description**: Standalone binary that provides code completion for [Skylark files](https://bazel.build/versions/master/docs/skylark/concepts.html) (.bzl). Input of the binary is a .bzl file and a location. Output is a list of possible completions. The main use-case is to provide completions for editors and IDEs.
-* **Knowledge prerequisite**: Experience with Java or Go. Some knowledge of Python is a plus. Some familiarity with the concept of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
+* **Description**: Standalone binary that provides code completion for [Skylark files](https://bazel.build/versions/master/docs/skylark/.html) (.bzl). Input of the binary is a .bzl file and a location. Output is a list of possible completions. The main use-case is to provide completions for editors and IDEs. You can find the code for AST, parser and evaluation [here](https://github.com/bazelbuild/bazel/tree/master/src/main/java/com/google/devtools/build/lib/syntax/).
+* **Knowledge prerequisite**: Experience with Java. Some knowledge of Python is a plus. Some familiarity with the concept of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 * **Mentor**: laurentlb (at google.com)
 
 ## Refactoring tools for .bzl files
 
-* **Description**: Standalone binary able to do code transformations on [Skylark files](https://bazel.build/versions/master/docs/skylark/concepts.html) (.bzl). We can for example build an equivalent of [go fix](https://golang.org/cmd/fix/) (automatically update old source files to use the new API). We can also build a tool to do custom transformations (e.g. rename symbol `foo` to `bar` in a file). This can be used on the command-line, for large changes across a code base, as well as integrated in editors and IDEs.
+* **Description**: Standalone binary able to do code transformations on [Skylark files](https://bazel.build/versions/master/docs/skylark/concepts.html) (.bzl). We can for example build an equivalent of [go fix](https://golang.org/cmd/fix/) (automatically update old source files to use the new API). We can also build a tool to do custom transformations (e.g. rename symbol `foo` to `bar` in a file). This can be used on the command-line, for large changes across a code base, as well as integrated in editors and IDEs. We currently have code to parse and pretty-print BUILD files, see [here](https://github.com/bazelbuild/buildifier). We'd like to extend the code to handle all bzl files (in particular function bodies). With this, it should be possible to do AST-based code transformations.
 * **Knowledge prerequisite**: Experience with Go. Some knowledge of Python is a plus. Some familiarity with the concept of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 * **Mentor**: laurentlb (at google.com)
 
