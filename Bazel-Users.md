@@ -12,7 +12,7 @@ Ascend is a Palo Alto startup that offers solutions for large data sets analysis
 "_Beeswax is a New York based startup that provides real time bidding as service. Bazel powers their Jenkins based continuous integration and deployment framework. Beeswax loves Bazel because it is blazingly fast, correct and well supported across many languages and platforms._"
 
 ### [Braintree](https://www.braintreepayments.com)
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Braintree-logo1.png" width="200" align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Braintree-logo1.png" width="150" align="right">
 Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went](https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
 
 ### [Compass](https://www.compass.com)
@@ -20,11 +20,10 @@ Braintree, a PayPal subsidiary, develops payment solutions for websites and appl
 Compass is a tech-driven real estate platform. With an elite team of real estate, technology and business professionals, we aim to be the best and most trusted source for home seekers.
 
 ### [Databricks](https://databricks.com)
-<img src="https://upload.wikimedia.org/wikipedia/en/0/09/Databricks_logo.png" width="200" align="right">
 Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 
 ### [Google](https://google.com)
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="200" align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="150" align="right">
 Bazel was designed to be able to scale to Google's needs and meet Google's requirements of reproducibility and platform/language support. All software at Google is built using Bazel. Google uses Bazel and its rules for millions of builds every day. 
 
 ### [Interaxon](https://www.choosemuse.com/)
@@ -44,20 +43,21 @@ Makani, now a Google subsidiary, develops energy kites and uses Bazel to build t
 Peloton Technology is an automated vehicle technology company that tackles truck accidents and fuel use. They use Bazel to _enable reliable builds for automotive safety systems_.
 
 ### [Pinterest](https://www.pinterest.com/)
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pinterest_Logo.svg/200px-Pinterest_Logo.svg.png" width="200" align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pinterest_Logo.svg/200px-Pinterest_Logo.svg.png" width="150" align="right">
 Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
 
 ### [Redfin](https://redfin.com/)
 Redfin is a next-generation real estate brokerage with full-service local agents. They use Bazel to build and deploy the website and various backend services.
 
 ### [Stripe](https://stripe.com)
-<img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Stripe_logo%2C_revised_2016.png/320px-Stripe_logo%2C_revised_2016.png" width="200" align="right">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Stripe_logo%2C_revised_2016.png/320px-Stripe_logo%2C_revised_2016.png" width="150" align="right">
 Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
+
 
 
 ***
 
-##Open source projects using Bazel
+## Open source projects using Bazel
 
 If your project uses Bazel, please update this wiki page with your project name, link, brief description of how you use Bazel. 
 
