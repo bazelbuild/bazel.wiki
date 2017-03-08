@@ -1,6 +1,7 @@
 **Wiki**
 
-* [[Bazel Users|Bazel-Users]]
+* [[Bazel Users]]
+* [[Project Ideas]]
 
 **Website**
 
