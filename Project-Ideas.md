@@ -35,6 +35,6 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 
 ## Dynamic thread pool sizing
 
-* **Description**: Bazel uses multiple threads to parallelize and speed up builds. Currently, the number of threads is static and set via a command line flag. This project should explore options to dynamically and adaptively set the number of threads depending on the workload, hardware, etc.
+* **Description**: Bazel uses multiple threads to parallelize and speed up builds. Currently, the number of threads is static and set via a command line flag. This project should explore options to dynamically and adaptively set the number of threads depending on the workload, hardware, etc. For more information see the[discussion](https://groups.google.com/forum/#!topic/bazel-discuss/GrhD1I9Id1M) on bazel-discuss.
 * **Knowledge prerequisite**: Benchmarking, Profiling, Performance Engineering
 * **Mentor**: buchgr (at google.com), philwo (at google.com)
