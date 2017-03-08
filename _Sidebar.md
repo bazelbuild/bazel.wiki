@@ -1,0 +1,11 @@
+[Docs](https://bazel.build/versions/master/docs/install.html)
+
+[Contribute](https://bazel.build/contributing.html)
+
+[Blog](https://bazel.build/blog/index.html)
+
+[Stack Overflow](stackoverflow.com/questions/tagged/bazel)
+
+[Mailing List](https://groups.google.com/forum/#!forum/bazel-discuss)
+
+[Twitter](https://twitter.com/bazelbuild)
