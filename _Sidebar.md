@@ -1,13 +1,13 @@
-Wiki
+**Wiki**
 
 * [[Bazel Users|Bazel-Users]]
 
-Bazel website
+**Website**
 
 * [Docs](https://bazel.build/versions/master/docs/install.html)
 * [Contribute](https://bazel.build/contributing.html)
 
-Connect
+**Connect**
 
 * [Blog](https://bazel.build/blog/index.html)
 * [Stack Overflow](stackoverflow.com/questions/tagged/bazel)
