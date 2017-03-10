@@ -16,7 +16,7 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 
 ## Improved visualization of `bazel query`
 
-* **Background**: [bazel query] is used to query the dependency graph of your build. It is possible to render the graph in an image ([see this blog post](https://www.kchodorow.com/blog/2015/04/24/have-you-ever-looked-at-your-build-i-mean-really-looked-at-your-build/)), but it's a bit limited. In particular, this is not useful for larger graphs.
+* **Background**: [bazel query](https://bazel.build/versions/master/docs/query.html) is used to query the dependency graph of your build. It is possible to render the graph in an image ([see this blog post](https://www.kchodorow.com/blog/2015/04/24/have-you-ever-looked-at-your-build-i-mean-really-looked-at-your-build/)), but it's a bit limited. In particular, this is not useful for larger graphs.
 * **Description**: We could build a graphical and/or interactive visualization of the graph. The goal is to provide a representation of the dependency graph, that is useful even for larger graphs. Ideally, this should be cross-platform.
 * **Knowledge prerequisite**: Experience with Java. Knowledge of graph algorithms. Experience with UI development.
 * **Mentor**: laurentlb (at google.com)
