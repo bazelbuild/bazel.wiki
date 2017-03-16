@@ -96,6 +96,10 @@ Gitiles is a simple repository browser for Git repositories, built on JGit.
 ### [GRPC](http://www.grpc.io)
 A language-and-platform-neutral remote procedure call system. (Bazel is a supported, although not primary, build system.)
 
+### [Guetzli](https://github.com/google/guetzli/)
+
+Guetzli is a JPEG encoder that aims for excellent compression density at high visual quality.
+
 ### [Gulava](http://www.github.com/google/gulava/)
 
 A Java code generator that lets you write Prolog-style predicates and use them seamlessly from normal Java code.
