@@ -11,6 +11,6 @@
 **Connect**
 
 * [Blog](https://bazel.build/blog/index.html)
-* [Stack Overflow](stackoverflow.com/questions/tagged/bazel)
+* [Stack Overflow](https://stackoverflow.com/questions/tagged/bazel)
 * [Mailing List](https://groups.google.com/forum/#!forum/bazel-discuss)
 * [Twitter](https://twitter.com/bazelbuild)
