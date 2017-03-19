@@ -8,7 +8,7 @@ From experience getting several toolchains to work both with Bazel and other bui
 
 Here is a complete [sample project](https://github.com/bazelbuild/bazel/tree/master/src/test/shell/bazel/testdata/bazel_toolchain_test_data) and its [testing script](https://github.com/bazelbuild/bazel/blob/master/src/test/shell/bazel/bazel_toolchain_test.sh).
 
-##Writing the BUILD file for the new repository
+## Writing the BUILD file for the new repository
 
 The compiler is going to be part of a separate repository. This means it needs a BUILD file.
 That could be included as part of the tarball, but it's usually easiest to keep it separate so changes don't require rebuilding the whole tarball.
@@ -109,7 +109,7 @@ new_http_archive(
 )
 ```
 
-##Writing the wrapper scripts
+## Writing the wrapper scripts
 
 [CROSSTOOL](#writing-the-crosstool) refers to the tools using relative paths which may not contain any `..`s, which means wrapper scripts in the same package are necessary.
 These wrapper scripts are also good places to set LD_LIBRARY_PATH if the compiler needs to refer to shared objects distributed with the binaries.
@@ -119,9 +119,9 @@ Here's the wrapper script I have for gcc, which is saved as `tools/arm_compiler/
 #!/bin/bash --norc
 
 PATH="external/linaroLinuxGcc49Repo/libexec/gcc/arm-linux-gnueabihf/4.9.3:$PATH" \
-	exec \
-	external/linaroLinuxGcc49Repo/bin/arm-linux-gnueabihf-gcc \
-	"$@"
+  exec \
+  external/linaroLinuxGcc49Repo/bin/arm-linux-gnueabihf-gcc \
+  "$@"
 ```
 The way I convinced clang to use the correct assembler and linker is by putting them as binaries next to the clang binary itself. This means a separate folder with the clang wrapper script and symlinks (without the target triple on the beginning) to the as and ld wrapper scripts. Here's `tools/arm_compiler/linaro_linux_gcc/clang_bin/clang`:
 ```bash
@@ -135,8 +135,8 @@ Here's the wrapper script for nm, saved as `tools/arm_compiler/linaro_linux_gcc/
 #!/bin/bash --norc
 
 exec -a arm-linux-gnueabihf-nm \
-	external/linaroLinuxGcc49Repo/bin/arm-linux-gnueabihf-nm \
-	"$@"
+  external/linaroLinuxGcc49Repo/bin/arm-linux-gnueabihf-nm \
+  "$@"
 ```
 ar, as, cpp, gcov, ld, objcopy, objdump, and strip all have wrapper scripts very similar to the nm one.
 
@@ -251,7 +251,7 @@ filegroup(
 )
 ```
 
-##Writing the CROSSTOOL
+## Writing the CROSSTOOL
 
 Bazel gets most of its information about the C/C++ toolchain from a file called [CROSSTOOL](https://github.com/bazelbuild/bazel/wiki/About-the-CROSSTOOL).
 
@@ -417,7 +417,7 @@ toolchain {
 }
 ```
 
-##Writing the BUILD file
+## Writing the BUILD file
 
 The BUILD file next to the CROSSTOOL is what ties everything together. The semantics of what files go where is a bit confusing, so it often involves some trial and error. In particular, which compiler tools call which other ones can be surprising. Here's what my tools/arm_compiler/BUILD looks like:
 ```python
@@ -483,7 +483,7 @@ cc_toolchain(
 )
 ```
 
-##Using the new toolchain
+## Using the new toolchain
 
 Building with this new toolchain looks like `bazel build --crosstool_top=//tools/arm_compiler:toolchain --cpu=armeabi-v7a`. You can differentiate between multiple toolchains for the same target using --compiler=.
 
@@ -491,7 +491,7 @@ The toolchain for tools that are built and executed during the compilation is se
 
 TODO(Brian): Actually try this example as-is without any tweaks.
 
-##Debugging tips
+## Debugging tips
 
 Figuring out how to get a particular toolchain to work with Bazel can be tricky. Some useful tips are:
   * Build with `--verbose_failures` so you can see exactly what command Bazel is running and play with it yourself.
