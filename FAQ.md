@@ -17,6 +17,7 @@ You can make [[a custom CROSSTOOL file|Building-with-a-custom-toolchain]].
 See answer [on StackOverflow](http://stackoverflow.com/questions/42982735/how-to-compile-bazel-on-centos-6-x)
 
 <a name="q3"/>
+
 ## 3. How to turn off sandboxing?
 
 Use the --spawn_strategy=standalone, --genrule_strategy=standalone, and/or --test_strategy=standalone flags.  E.g.,
