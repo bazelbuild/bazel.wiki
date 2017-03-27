@@ -1,4 +1,4 @@
-##Welcome to the Bazel wiki! 
+## Welcome to the Bazel wiki! 
 
 The Bazel wiki is editable by anybody.
 
