@@ -26,6 +26,10 @@ Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="150" align="right">
 Bazel was designed to be able to scale to Google's needs and meet Google's requirements of reproducibility and platform/language support. All software at Google is built using Bazel. Google uses Bazel and its rules for millions of builds every day. 
 
+### [Huawei](http://www.huawei.com/)
+
+Huawei Technologies is a multinational networking and telecommunications equipment and services company headquartered in Shenzhen, Guangdong.
+
 ### [Interaxon](https://www.choosemuse.com/)
 
 InteraXon is a thought-controlled computing firm that creates hardware and software platforms to convert brainwaves into digital signals.
