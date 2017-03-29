@@ -28,7 +28,7 @@ Bazel was designed to be able to scale to Google's needs and meet Google's requi
 
 ### [Huawei](http://www.huawei.com/)
 
-Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a maven-built project into bazel-bulit one.
+Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a maven-built project into bazel-bulit one. More and more projects will use bazel in recent future.
 
 ### [Interaxon](https://www.choosemuse.com/)
 
