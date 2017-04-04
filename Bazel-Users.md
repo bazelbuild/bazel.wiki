@@ -131,6 +131,7 @@ Grammars for programming languages are traditionally specified statically. They 
 as objects that can be reconfigured dynamically.
 
 ### [TensorFlow](http://tensorflow.org)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/TensorFlowLogo.png" width="150" align="right">
 
 An open source software library for machine intelligence.
 
