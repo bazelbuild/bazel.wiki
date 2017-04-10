@@ -82,6 +82,10 @@ Dagger is a fully static, compile-time dependency injection framework for both J
 
 A customisable 3D platform for agent-based AI research.
 
+### [Envoy](https://github.com/lyft/envoy)
+
+C++ L7 proxy and communication bus
+
 ### [Error Prone](https://github.com/google/error-prone)
 
 Catches common Java mistakes as compile-time errors. (Migration to Bazel is in progress.)
