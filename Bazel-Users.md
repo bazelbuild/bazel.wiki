@@ -141,6 +141,10 @@ Top-level domain name registry service on Google App Engine.
 Grammars for programming languages are traditionally specified statically. They are hard to compose and reuse due to ambiguities that inevitably arise. PetitParser combines ideas from scannnerless parsing, parser combinators, parsing expression grammars and packrat parsers to model grammars and parsers
 as objects that can be reconfigured dynamically.
 
+### [Roughtime](https://roughtime.googlesource.com/roughtime)
+
+Roughtime is a project that aims to provide secure time synchronisation.
+
 ### [Sonnet](https://github.com/deepmind/sonnet)
 
 Sonnet is a library built on top of TensorFlow for building complex neural networks.
