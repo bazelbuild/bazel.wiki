@@ -2,7 +2,7 @@ In order to be able to invoke the compiler with the right options, Bazel needs s
 
 The external information about the compiler is encoded into an ASCII protobuf, which is read by Bazel whenever a build operation is requested. The file must be named CROSSTOOL and must be present in the top-level toolchain directory (the value given to the `--crosstool_top` flag). At present, if the file is not available, Bazel falls back to its previous hard-coded implementation.
 
-##What does Bazel need to know?
+## What does Bazel need to know?
 
 Bazel needs to know:
 
@@ -20,10 +20,10 @@ Bazel needs to know:
 * additional make variables that should be available when this compiler is used, especially CC_FLAGS
 * if the compiler has support for multiple architectures, it needs to know all these things for all supported architectures
 
-##Crosstool configuration file format
+## Crosstool configuration file format
 
 As the file format, we have decided to use the ASCII protobuf format. This has the advantage of being human-readable, so ad-hoc changes to the file can be made to test what effect certain changes have. The definition is stored in [src/main/protobuf/crosstool_config.proto](https://github.com/bazelbuild/bazel/blob/3f611ab4ee905c09aff05f8fd8f19517be54efa6/src/main/protobuf/crosstool_config.proto), and contains some documentation for each of the fields.
 
-##Create a configuration file
+## Create a configuration file
 
 The easiest way to create a file is to use an existing configuration and adapt it to the new compiler.
