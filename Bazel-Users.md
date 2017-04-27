@@ -124,6 +124,10 @@ A Java code generator that lets you write Prolog-style predicates and use them s
 
 Heron is a realtime, distributed, fault-tolerant stream processing engine from Twitter.
 
+### [JGit](https://eclipse.org/jgit/)
+
+JGit is a lightweight, pure Java library implementing the Git version control system.
+
 ### [Jsonnet](http://google.github.io/jsonnet/doc/)
 
 An elegant, formally-specified config generation language for JSON. (Bazel is a supported build system.)
