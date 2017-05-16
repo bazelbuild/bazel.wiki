@@ -64,6 +64,9 @@ Redfin is a next-generation real estate brokerage with full-service local agents
 
 Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
 
+### [Uber Advanced Technologies Group](https://www.uber.com/info/atg/)
+Uber Advanced Technologies Group is focused on autonomous vehicle efforts at Uber, including trucking/freight and autonomous ride sharing. The organization uses Bazel as its primary build system.
+
 ### [Vistar Media](http://vistarmedia.com)
 Vistar Media is an advertising platform that enables brands to reach consumers based on their behavior in the physical world. Their engineering team is primarily based out of Philadelphia and is using Bazel for builds, deploys, to speed up testing, and to consolidate repositories written with a variety of different technologies.
 
