@@ -23,6 +23,11 @@ Compass is a tech-driven real estate platform. With an elite team of real estate
 ### [Databricks](https://databricks.com)
 Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 
+### [Dropbox](https://www.dropbox.com/)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Dropbox_logo_2015.svg" width="150" align="right">
+At Dropbox, Bazel is a key component to our distributed build and test environment. We use Bazel to combine Typescript/Python/Go/C/Rust into reliable production releases.
+
+
 ### [Google](https://google.com)
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="150" align="right">
 Bazel was designed to be able to scale to Google's needs and meet Google's requirements of reproducibility and platform/language support. All software at Google is built using Bazel. Google uses Bazel and its rules for millions of builds every day. 
