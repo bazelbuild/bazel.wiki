@@ -134,6 +134,10 @@ A Java code generator that lets you write Prolog-style predicates and use them s
 
 Heron is a realtime, distributed, fault-tolerant stream processing engine from Twitter.
 
+### [Istio](https://istio.io/)
+
+An open platform to connect, manage, and secure microservices
+
 ### [JGit](https://eclipse.org/jgit/)
 
 JGit is a lightweight, pure Java library implementing the Git version control system.
