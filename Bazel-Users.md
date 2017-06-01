@@ -23,6 +23,9 @@ Compass is a tech-driven real estate platform. With an elite team of real estate
 ### [Databricks](https://databricks.com)
 Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 
+### [Deep Silver FISHLABS](https://www.dsfishlabs.com)
+<img src="https://www.dsfishlabs.com/img/dsfl/header/dsfishlabs_logos_pic.png" width="150" align="right"> Deep Silver FISHLABS is a developer of high-end 3D games. They use Bazel with C++/Python/Go/C as a base for their internal build tooling and especially for baking and deploying all their 3D Assets.
+
 ### [Dropbox](https://www.dropbox.com/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Dropbox_logo_2015.svg" width="150" align="right">
 At Dropbox, Bazel is a key component to our distributed build and test environment. We use Bazel to combine Typescript/Python/Go/C/Rust into reliable production releases.
