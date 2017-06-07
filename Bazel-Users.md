@@ -72,6 +72,11 @@ Redfin is a next-generation real estate brokerage with full-service local agents
 
 Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
 
+### [Two Sigma](https://www.twosigma.com/)
+<img src="https://upload.wikimedia.org/wikipedia/en/5/54/2_sigma_logo.png" width="150" align="right">
+
+Two Sigma is a New York-headquartered technology company dedicated to finding value in the world’s data.
+
 ### [Uber Advanced Technologies Group](https://www.uber.com/info/atg/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Uber_logo.svg/220px-Uber_logo.svg.png" width="150" align="right">
 
