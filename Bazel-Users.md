@@ -59,7 +59,7 @@ Peloton Technology is an automated vehicle technology company that tackles truck
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pinterest_Logo.svg/200px-Pinterest_Logo.svg.png" width="150" align="right">
 Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
 
-### [PubRef](https://pubref.com)
+### [PubRef](https://pubref.org)
 <img src="https://pubref.org/images/pipeline-logo.png" width="75" align="right">
 
 PubRef is an emerging scientific publishing platform.  They use Bazel with [rules_closure](https://github.com/bazelbuild/rules_closure) to build the frontend, native java rules to build the main backend, [rules_go](https://github.com/bazelbuild/rules_go), [rules_node](https://github.com/pubref/rules_node), and [rules_kotlin](https://github.com/pubref/rules_kotlin) to build assorted backend services.  [rules_protobuf](https://github.com/pubref/rules_protobuf) is used to assist with gRPC-based communication between backend services.  PubRef.org is based in Boulder, CO.  
