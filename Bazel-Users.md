@@ -85,6 +85,10 @@ Uber Advanced Technologies Group is focused on autonomous vehicle efforts at Ube
 ### [Vistar Media](http://vistarmedia.com)
 Vistar Media is an advertising platform that enables brands to reach consumers based on their behavior in the physical world. Their engineering team is primarily based out of Philadelphia and is using Bazel for builds, deploys, to speed up testing, and to consolidate repositories written with a variety of different technologies.
 
+### [FINDMINE](http://www.findmine.com)
+<img src="https://www.findmine.com//static/assets/landpage/findmine-color-logo.png" width="150" align="right">
+FINDMINE is a automation technology for the retail industry that uses machine learning to scale the currently manual and tedious process of product curation. We use Bazel to mechanize our entire python package building, testing, and deployment process.
+
 ***
 
 ## Open source projects using Bazel
