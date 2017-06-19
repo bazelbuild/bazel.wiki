@@ -53,17 +53,28 @@ Improbable.io develops SpatialOS, a distributed operating system that enables cr
 ### [Makani](https://www.google.com/makani)
 Makani, now a Google subsidiary, develops energy kites and uses Bazel to build their software (including their embedded C++ software).
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Meetup_Logo.png" width="100" align="right">
+
+### [Meetup](http://www.meetup.com/)
+
+Meetup is an online social networking portal that facilitates offline group meetings.
+The Meetup engineering team contributes to [rules_scala](https://github.com/bazelbuild/rules_scala) and is the maintainer of [rules_avro](https://github.com/meetup/rules_avro) and [rules_openapi](https://github.com/meetup/rules_openapi).
+
 
 ### [Peloton Technology](http://www.peloton-tech.com)
 
 Peloton Technology is an automated vehicle technology company that tackles truck accidents and fuel use. They use Bazel to _enable reliable builds for automotive safety systems_.
 
+
 ### [Pinterest](https://www.pinterest.com/)
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pinterest_Logo.svg/200px-Pinterest_Logo.svg.png" width="150" align="right">
+
 Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
 
-### [PubRef](https://pubref.org)
 <img src="https://pubref.org/images/pipeline-logo.png" width="75" align="right">
+
+### [PubRef](https://pubref.org)
 
 PubRef is an emerging scientific publishing platform.  They use Bazel with [rules_closure](https://github.com/bazelbuild/rules_closure) to build the frontend, native java rules to build the main backend, [rules_go](https://github.com/bazelbuild/rules_go), [rules_node](https://github.com/pubref/rules_node), and [rules_kotlin](https://github.com/pubref/rules_kotlin) to build assorted backend services.  [rules_protobuf](https://github.com/pubref/rules_protobuf) is used to assist with gRPC-based communication between backend services.  PubRef.org is based in Boulder, CO.  
 
