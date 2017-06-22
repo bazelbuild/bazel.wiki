@@ -1,7 +1,6 @@
 *Using Bazel? Feel free to add your project or company to this page and [on StackShare](https://stackshare.io/bazel)*
 
 ## Companies using Bazel
-If your company uses Bazel, please update this wiki page with your company name, link, brief description of how you use Bazel. If possible, please tell us where you are located. We will use this information to schedule future events and meetups related to Bazel.
 
 ### [Ascend.io](https://ascend.io)
 
@@ -102,8 +101,6 @@ Vistar Media is an advertising platform that enables brands to reach consumers b
 ***
 
 ## Open source projects using Bazel
-
-If your project uses Bazel, please update this wiki page with your project name, link, brief description of how you use Bazel. 
 
 ### [CallBuilder](https://github.com/google/CallBuilder)
 
