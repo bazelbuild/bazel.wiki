@@ -2,6 +2,15 @@
 
 ## Companies using Bazel
 
+### [Asana](https://asana.com)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Asana_logo.svg/256px-Asana_logo.svg.png" width="100" align="right">
+Asana is a web and mobile application designed to help teams track their work.
+In their own words: 
+
+> Bazel has increased reliability, stability, and speed for all of builds/tests at Asana. We no longer need to clean because of incorrect caches.
+
+
 ### [Ascend.io](https://ascend.io)
 
 Ascend is a Palo Alto startup that offers solutions for large data sets analysis. Their motto is _Big data is hard. We make it easy_.
