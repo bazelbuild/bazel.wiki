@@ -29,6 +29,8 @@ Braintree, a PayPal subsidiary, develops payment solutions for websites and appl
 Compass is a tech-driven real estate platform. With an elite team of real estate, technology and business professionals, we aim to be the best and most trusted source for home seekers.
 
 ### [Databricks](https://databricks.com)
+
+<img src="https://upload.wikimedia.org/wikipedia/en/0/09/Databricks_logo.png" width="100" align="right">
 Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 
 ### [Deep Silver FISHLABS](https://www.dsfishlabs.com)
