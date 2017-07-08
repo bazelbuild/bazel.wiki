@@ -176,6 +176,10 @@ JGit is a lightweight, pure Java library implementing the Git version control sy
 
 An elegant, formally-specified config generation language for JSON. (Bazel is a supported build system.)
 
+### [Kubernetes](https://github.com/kubernetes/kubernetes)
+
+Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.
+
 ### [Kythe](https://github.com/google/kythe)
 
 An ecosystem for building tools that work with code.
