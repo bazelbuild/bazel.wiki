@@ -178,6 +178,7 @@ An elegant, formally-specified config generation language for JSON. (Bazel is a 
 
 ### [Kubernetes](https://github.com/kubernetes/kubernetes)
 
+<img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" width="80" align="right">
 Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.
 
 ### [Kythe](https://github.com/google/kythe)
