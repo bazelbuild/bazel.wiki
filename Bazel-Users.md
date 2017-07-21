@@ -40,6 +40,10 @@ Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Dropbox_logo_2015.svg" width="150" align="right">
 At Dropbox, Bazel is a key component to our distributed build and test environment. We use Bazel to combine Typescript/Python/Go/C/Rust into reliable production releases.
 
+### [Etsy](https://www.etsy.com/)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Etsy_logo_lg_rgb.png" width="150" align="right">
+Etsy uses Bazel to build and test its Java-based search platform. Bazel produces both packages for bare metal servers and repeatable Docker images.
+
 ### [FINDMINE](http://www.findmine.com)
 <img src="https://www.findmine.com//static/assets/landpage/findmine-color-logo.png" width="150" align="right">
 FINDMINE is a automation technology for the retail industry that uses machine learning to scale the currently manual and tedious process of product curation. We use Bazel to mechanize our entire python package building, testing, and deployment process.
