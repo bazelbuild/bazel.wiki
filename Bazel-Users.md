@@ -117,6 +117,10 @@ Vistar Media is an advertising platform that enables brands to reach consumers b
 
 ## Open source projects using Bazel
 
+### [Abseil](https://abseil.io/)
+
+Abseil is an open-source collection of C++ code (compliant to C++11) designed to augment the C++ standard library.
+
 ### [CallBuilder](https://github.com/google/CallBuilder)
 
 A Java code generator that allows you to create a builder by writing one function.
