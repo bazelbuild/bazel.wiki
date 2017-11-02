@@ -379,3 +379,7 @@ At this point we successfully compiled our source. This error message is shown b
     compiler_flag: "external/emscripten_toolchain/system/include/libc"
 
 into our toolchain in the CROSSTOOL. And with this last change, we finally compile and link. \o/
+
+A lot is still missing. We cannot produce libraries with this toolchain yet (we use /bin/false for archiver, but emar.sh should be used instead). I'm not even sure if emscripten supports shared libraries. We don't specify any custom flags for compilation or linking. From my experience what we went through in this tutorial is *the* frustrating part of dealing with crosstool. Specifying flag using `compiler_flag` or `linker_flag` and friends (or if you live at the edge using action_configs and features) is much easier, since we at least have something that works and we can improve it incrementally.
+
+But isn't it cool that "all" (very big quotes :) we need to do to support new toolchain or to target new platform is to write the CROSSTOOL? Of course in the real world it is more complicated than that, but bazel does allow you to encapsulate compilation and linking specifics of a platform solely in the CROSSTOOL.
