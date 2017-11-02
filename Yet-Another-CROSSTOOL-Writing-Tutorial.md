@@ -53,22 +53,150 @@ And the corresponding entry in the BUILD file:
 
 Now we'll repeatedly run `bazel build --config=asmjs helloworld.js`, showing the error message, fixing the problem, and trying again.
 
+***
     no such package 'toolchain': BUILD file not found on package path
 
 We specify `--crosstool_top=//toolchain:emscripten` in the `.bazelrc`. Package `toolchain` doesn't yet exist. 
 We fix it by creating a directory and empty BUILD file in it.
 
+***
     no such target '//toolchain:emscripten': target 'emscripten' not declared in package 'toolchain'
     defined by .../toolchain/BUILD
 
 The package `toolchain`, exists, but it doesn't define `emscripten` target. Let's make things simple for now by defining an empty filegroup:
 
     # toolchain/BUILD
+    package(default_visibility = ['//visibility:public'])
+
     filegroup(name = "emscripten")
 
-And we proceed to the next error.
-
+***
     The crosstool_top you specified was resolved to '//toolchain:emscripten',
     which does not contain a CROSSTOOL file.
 
 Currently we don't specify `CROSSTOOL` file as an input of any rule, bazel just assumes that whatever you set `--crosstool_top` to, there will be a `CROSSTOOL` file in that package. Let's add an empty one.
+
+***
+    Could not read the crosstool configuration file 'CROSSTOOL
+    file .../toolchain/CROSSTOOL', because of an incomplete protocol 
+    buffer (Message missing required fields: major_version, minor_version,
+    default_target_cpu)
+
+Bazel reads content of the `CROSSTOOL` file but is not pleased. Let's add only those required fields.
+
+***
+    # toolchain/CROSSTOOL
+    major_version: "1"
+    minor_version: "0"
+    # Legacy, deprecated field, that hlopko@ should finally remove.
+    default_target_cpu: "asmjs"
+
+***
+    No toolchain found for cpu 'asmjs'. Valid cpus are: []
+
+In the `.bazelrc` we specify `--crosstool_top` and `--cpu`. In the most advanced case we would also specify `--glibc` and `--compiler`, forming a triplet based on which bazel selects the `toolchain` from CROSSTOOL. In the case of full triplet, the error message would be `No toolchain found for --cpu='asmjs' --compiler='emscripten' --glibc='unknown'. Valid toolchains are: []`. Let's fix it by adding `toolchain` section into `CROSSTOOL`:
+
+    # toolchain/CROSSTOOL
+    # ...
+    toolchain {
+        toolchain_identifier: "asmjs-toolchain"
+        host_system_name: "i686-unknown-linux-gnu"
+        target_system_name: "asmjs-unknown-emscripten"
+        target_cpu: "asmjs"
+        target_libc: "unknown"
+        compiler: "emscripten"
+        abi_version: "unknown"
+        abi_libc_version: "unknown"
+    }
+
+With this bazel will correctly consume the triplet. If we insist on providing only `--cpu`, we need to add the defaults:
+
+    # toolchain/CROSSTOOL
+    # ...
+    default_toolchain {
+        cpu: "asmjs"
+        toolchain_identifier: "emscripten-asmjs"
+    }
+
+`toolchain_identifier`s from `default_toolchain` and `toolchain` must match. There is no other use for these fields.
+
+***
+    The specified --crosstool_top '//toolchain:emscripten' is not a valid cc_toolchain_suite rule
+
+Bazel finally discovered that our `--crosstool_top` doesn't point to the `cc_toolchain_suite` rule. Fix:
+
+    # toolchain/BUILD
+    # ...
+    cc_toolchain_suite(
+        name = "emscripten",
+        toolchains = {
+             "asmjs|emscripten": ":asmjs_toolchain",
+        },
+    )
+
+Magically looking `toolchains` attribute just maps cpu and compiler values to cc_toolchains. This is needed to map what BUILD file sees with what is in the CROSSTOOL. We have no `cc_toolchain` yet as bazel reminds us right away.
+
+***
+    The label '//toolchain:asmjs_toolchain' is not a cc_toolchain rule
+
+Now we come to the important milestone. We need to define `cc_toolchain` targets for all toolchains in the CROSSTOOL. This is where we need to specify all the files that the toolchain consists of, so bazel can correctly setup the sandbox. Let's start with all empty toolchain.
+
+    # toolchain/BUILD
+    # ...
+    filegroup(name = "empty")
+    cc_toolchain(
+        name = "asmjs_toolchain",
+        all_files = ":empty",
+        compiler_files = ":empty",
+        cpu = "asmjs",
+        dwp_files = ":empty",
+        dynamic_runtime_libs = [":empty"],
+        linker_files = ":empty",
+        objcopy_files = ":empty",
+        static_runtime_libs = [":empty"],
+        strip_files = ":empty",
+        supports_param_files = 0,
+    )
+
+***
+    .../BUILD:1:1: C++ compilation of rule '//:helloworld.js' failed (Exit 1)
+    src/main/tools/linux-sandbox-pid1.cc:421: 
+        "execvp(toolchain/DUMMY_GCC_TOOL, 0x11f20e0)": No such file or directory
+    Target //:helloworld.js failed to build
+
+At this point bazel is happy enough to try to compile things. At the time of writing this wiki page we were in the process of updating the old, legacy way of specifying toolchains in the CROSSTOOL using fields like `compiler_flag` or `linker_flag`. Bazel inspected all the tools defined by the CROSSTOOL and used them to initialize what we call feature configuration. Let's talk about that later. To more forward, we need to give bazel little bit more information about the toolchain by describing tools that it can use.
+
+    # toolchain/CROSSTOOL
+      tool_path {
+          name: "gcc"
+          path: "emcc.sh"
+      }
+      tool_path {
+          name: "ld"
+          path: "emcc.sh"
+      }
+      tool_path {
+          name: "ar"
+          path: "/bin/false"
+      }
+      tool_path {
+          name: "cpp"
+          path: "/bin/false"
+      }
+      tool_path {
+          name: "gcov"
+          path: "/bin/false"
+      }
+      tool_path {
+          name: "nm"
+          path: "/bin/false"
+      }
+      tool_path {
+          name: "objdump"
+          path: "/bin/false"
+      }
+      tool_path {
+          name: "strip"
+          path: "/bin/false"
+      }
+
