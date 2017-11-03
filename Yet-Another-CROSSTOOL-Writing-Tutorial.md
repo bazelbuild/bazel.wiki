@@ -4,7 +4,7 @@ Let's say that for some reason we need to configure our C++ toolchain in Bazel. 
 
 Hopefully this wiki page will improve the situation. I'll try to do this the incremental, one error at a time way.
 
-**DISCLAIMER: We are very well aware that specifying C++ toolchains in Bazel is suboptimal for many reasons and we are actively working on improving the story. We hope that this wiki page will be soon obsolete and replaced by something much nicer to work with. In the meantime, bear with us, and don't hesitate to ask on bazel-discuss if you struggle. with something.**
+**DISCLAIMER: We are very well aware that specifying C++ toolchains in Bazel is suboptimal for many reasons and we are actively working on improving the story. We hope that this wiki page will be soon obsolete and replaced by something much nicer to work with. In the meantime, bear with us, and don't hesitate to ask on bazel-discuss if you struggle with something.**
 
 # Goal
 
