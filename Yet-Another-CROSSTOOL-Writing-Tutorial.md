@@ -116,7 +116,7 @@ With this bazel will correctly consume the triplet. If we insist on providing on
     # ...
     default_toolchain {
         cpu: "asmjs"
-        toolchain_identifier: "emscripten-asmjs"
+        toolchain_identifier: "asmjs-toolchain"
     }
 
 `toolchain_identifier`s from `default_toolchain` and `toolchain` must match. There is no other use for these fields.
