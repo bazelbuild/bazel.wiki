@@ -57,7 +57,7 @@ Bazel was designed to be able to scale to Google's needs and meet Google's requi
 Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a maven-built project into bazel-built one. More and more projects will use bazel in recent future.
 
 ### [LingoChamp](https://www.liulishuo.com/en)
-<img src="https://avatars2.githubusercontent.com/u/7429349?s=200&v=4" width="150" align="right">
+<img src="https://avatars2.githubusercontent.com/u/7429349?s=100&v=4" width="100" align="right">
 LingoChamp provides professional solutions to English learners. We use Bazel for our go, java and python projects.
 
 ### [Interaxon](https://www.choosemuse.com/)
