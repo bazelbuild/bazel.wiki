@@ -124,7 +124,7 @@ With this bazel will correctly consume the triplet. If we insist on providing on
 ***
     The specified --crosstool_top '//toolchain:emscripten' is not a valid cc_toolchain_suite rule
 
-Bazel finally discovered that our `--crosstool_top` doesn't point to the `cc_toolchain_suite` rule. Fix:
+Bazel finally discovered that our `--crosstool_top` doesn't point to the `cc_toolchain_suite` rule. We have to remove the empty filegroup and add `cc_toolchain_suite` instead:
 
     # toolchain/BUILD
     # ...
