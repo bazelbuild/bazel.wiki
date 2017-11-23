@@ -1,0 +1,238 @@
+*Using Bazel? Feel free to add your project or company to this page and [on StackShare](https://stackshare.io/bazel)*
+
+## Companies using Bazel
+
+### [Asana](https://asana.com)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Asana_logo.svg/256px-Asana_logo.svg.png" width="100" align="right">
+Asana is a web and mobile application designed to help teams track their work.
+In their own words: 
+
+> Bazel has increased reliability, stability, and speed for all of builds/tests at Asana. We no longer need to clean because of incorrect caches.
+
+
+### [Ascend.io](https://ascend.io)
+
+Ascend is a Palo Alto startup that offers solutions for large data sets analysis. Their motto is _Big data is hard. We make it easy_.
+
+### [Beeswax](https://www.beeswax.com/)
+
+"_Beeswax is a New York based startup that provides real time bidding as service. Bazel powers their Jenkins based continuous integration and deployment framework. Beeswax loves Bazel because it is blazingly fast, correct and well supported across many languages and platforms._"
+
+### [Braintree](https://www.braintreepayments.com)
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Braintree-logo1.png" width="150" align="right">
+
+Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went](https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
+
+### [Compass](https://www.compass.com)
+
+Compass is a tech-driven real estate platform. With an elite team of real estate, technology and business professionals, we aim to be the best and most trusted source for home seekers.
+
+### [Databricks](https://databricks.com)
+
+<img src="https://upload.wikimedia.org/wikipedia/en/0/09/Databricks_logo.png" width="100" align="right">
+Databricks provides cloud-based integrated workspaces based on Apache Spark™.
+
+### [Deep Silver FISHLABS](https://www.dsfishlabs.com)
+<img src="https://www.dsfishlabs.com/img/dsfl/header/dsfishlabs_logos_pic.png" width="150" align="right"> Deep Silver FISHLABS is a developer of high-end 3D games. They use Bazel with C++/Python/Go/C as a base for their internal build tooling and especially for baking and deploying all their 3D Assets.
+
+### [Dropbox](https://www.dropbox.com/)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Dropbox_logo_2015.svg" width="150" align="right">
+At Dropbox, Bazel is a key component to our distributed build and test environment. We use Bazel to combine Typescript/Python/Go/C/Rust into reliable production releases.
+
+### [Etsy](https://www.etsy.com/)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Etsy_logo_lg_rgb.png" width="150" align="right">
+Etsy uses Bazel to build and test its Java-based search platform. Bazel produces both packages for bare metal servers and repeatable Docker images.
+
+### [FINDMINE](http://www.findmine.com)
+<img src="https://www.findmine.com//static/assets/landpage/findmine-color-logo.png" width="150" align="right">
+FINDMINE is a automation technology for the retail industry that uses machine learning to scale the currently manual and tedious process of product curation. We use Bazel to mechanize our entire python package building, testing, and deployment process.
+
+### [Google](https://google.com)
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="150" align="right">
+Bazel was designed to be able to scale to Google's needs and meet Google's requirements of reproducibility and platform/language support. All software at Google is built using Bazel. Google uses Bazel and its rules for millions of builds every day. 
+
+### [Huawei](http://www.huawei.com/)
+
+Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a maven-built project into bazel-built one. More and more projects will use bazel in recent future.
+
+### [LingoChamp](https://www.liulishuo.com/en)
+<img src="https://avatars2.githubusercontent.com/u/7429349?s=100&v=4" width="100" align="right">
+LingoChamp provides professional solutions to English learners. We use Bazel for our go, java and python projects.
+
+### [Interaxon](https://www.choosemuse.com/)
+
+InteraXon is a thought-controlled computing firm that creates hardware and software platforms to convert brainwaves into digital signals.
+
+### [Improbable.io](https://improbable.io/)
+
+Improbable.io develops SpatialOS, a distributed operating system that enables creating huge simulations inhabited by millions of complex entities.
+
+### [Makani](https://www.google.com/makani)
+Makani, now a Google subsidiary, develops energy kites and uses Bazel to build their software (including their embedded C++ software).
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Meetup_Logo.png" width="100" align="right">
+
+### [Meetup](http://www.meetup.com/)
+
+Meetup is an online social networking portal that facilitates offline group meetings.
+The Meetup engineering team contributes to [rules_scala](https://github.com/bazelbuild/rules_scala) and is the maintainer of [rules_avro](https://github.com/meetup/rules_avro) and [rules_openapi](https://github.com/meetup/rules_openapi).
+
+
+### [Peloton Technology](http://www.peloton-tech.com)
+
+Peloton Technology is an automated vehicle technology company that tackles truck accidents and fuel use. They use Bazel to _enable reliable builds for automotive safety systems_.
+
+
+### [Pinterest](https://www.pinterest.com/)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pinterest_Logo.svg/200px-Pinterest_Logo.svg.png" width="150" align="right">
+
+Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
+
+<img src="https://pubref.org/images/pipeline-logo.png" width="75" align="right">
+
+### [PubRef](https://pubref.org)
+
+PubRef is an emerging scientific publishing platform.  They use Bazel with [rules_closure](https://github.com/bazelbuild/rules_closure) to build the frontend, native java rules to build the main backend, [rules_go](https://github.com/bazelbuild/rules_go), [rules_node](https://github.com/pubref/rules_node), and [rules_kotlin](https://github.com/pubref/rules_kotlin) to build assorted backend services.  [rules_protobuf](https://github.com/pubref/rules_protobuf) is used to assist with gRPC-based communication between backend services.  PubRef.org is based in Boulder, CO.  
+
+### [Redfin](https://redfin.com/)
+Redfin is a next-generation real estate brokerage with full-service local agents. They use Bazel to build and deploy the website and various backend services.
+
+### [Stripe](https://stripe.com)
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Stripe_logo%2C_revised_2016.png/320px-Stripe_logo%2C_revised_2016.png" width="150" align="right">
+
+Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
+
+### [Two Sigma](https://www.twosigma.com/)
+<img src="https://upload.wikimedia.org/wikipedia/en/5/54/2_sigma_logo.png" width="150" align="right">
+
+Two Sigma is a New York-headquartered technology company dedicated to finding value in the world’s data.
+
+### [Uber Advanced Technologies Group](https://www.uber.com/info/atg/)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Uber_logo.svg/220px-Uber_logo.svg.png" width="150" align="right">
+
+Uber Advanced Technologies Group is focused on autonomous vehicle efforts at Uber, including trucking/freight and autonomous ride sharing. The organization uses Bazel as its primary build system.
+
+### [Vistar Media](http://vistarmedia.com)
+Vistar Media is an advertising platform that enables brands to reach consumers based on their behavior in the physical world. Their engineering team is primarily based out of Philadelphia and is using Bazel for builds, deploys, to speed up testing, and to consolidate repositories written with a variety of different technologies.
+
+***
+
+## Open source projects using Bazel
+
+### [Abseil](https://abseil.io/)
+
+Abseil is an open-source collection of C++ code (compliant to C++11) designed to augment the C++ standard library.
+
+### [CallBuilder](https://github.com/google/CallBuilder)
+
+A Java code generator that allows you to create a builder by writing one function.
+
+### [Copybara](https://github.com/google/copybara)
+
+Copybara is a tool for transforming and moving code between repositories.
+
+### [Dagger](https://google.github.io/dagger/)
+
+Dagger is a fully static, compile-time dependency injection framework for both Java and Android.
+
+### [Deepmind Lab](https://github.com/deepmind/lab)
+
+A customisable 3D platform for agent-based AI research.
+
+### [Envoy](https://github.com/lyft/envoy)
+
+C++ L7 proxy and communication bus
+
+### [Error Prone](https://github.com/google/error-prone)
+
+Catches common Java mistakes as compile-time errors. (Migration to Bazel is in progress.)
+
+### [FFruit](https://gitlab.com/perezd/ffruit/)
+
+FFruit is a free & open source Android application to the popular service [Falling Fruit](https://fallingfruit.org).
+
+### [Gerrit Code Review](https://gerritcodereview.com)
+
+Gerrit is a code review and project management tool for Git based projects.
+
+### [Gitiles](https://gerrit.googlesource.com/gitiles/)
+
+Gitiles is a simple repository browser for Git repositories, built on JGit.
+
+### [GRPC](http://www.grpc.io)
+A language-and-platform-neutral remote procedure call system. (Bazel is a supported, although not primary, build system.)
+
+### [Guetzli](https://github.com/google/guetzli/)
+
+Guetzli is a JPEG encoder that aims for excellent compression density at high visual quality.
+
+### [Gulava](http://www.github.com/google/gulava/)
+
+A Java code generator that lets you write Prolog-style predicates and use them seamlessly from normal Java code.
+
+### [Heron](http://twitter.github.io/heron/)
+
+Heron is a realtime, distributed, fault-tolerant stream processing engine from Twitter.
+
+### [Istio](https://istio.io/)
+
+An open platform to connect, manage, and secure microservices
+
+### [JGit](https://eclipse.org/jgit/)
+
+JGit is a lightweight, pure Java library implementing the Git version control system.
+
+### [Jsonnet](http://google.github.io/jsonnet/doc/)
+
+An elegant, formally-specified config generation language for JSON. (Bazel is a supported build system.)
+
+### [Kubernetes](https://github.com/kubernetes/kubernetes)
+
+<img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" width="80" align="right">
+Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.
+
+### [Kythe](https://github.com/google/kythe)
+
+An ecosystem for building tools that work with code.
+
+### [Nomulus](https://github.com/google/nomulus)
+
+Top-level domain name registry service on Google App Engine.
+
+### [PetitParser for Java](https://github.com/petitparser/java-petitparser)
+
+Grammars for programming languages are traditionally specified statically. They are hard to compose and reuse due to ambiguities that inevitably arise. PetitParser combines ideas from scannnerless parsing, parser combinators, parsing expression grammars and packrat parsers to model grammars and parsers
+as objects that can be reconfigured dynamically.
+
+### [Roughtime](https://roughtime.googlesource.com/roughtime)
+
+Roughtime is a project that aims to provide secure time synchronisation.
+
+### [Sonnet](https://github.com/deepmind/sonnet)
+
+Sonnet is a library built on top of TensorFlow for building complex neural networks.
+
+### [TensorFlow](http://tensorflow.org)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/TensorFlowLogo.png" width="150" align="right">
+
+An open source software library for machine intelligence.
+
+### [Trunk](https://github.com/mzhaom/trunk)
+
+A collection of C++/Java opensource projects with BUILD files so they can be built with Bazel with out of box support for protobuf and grpc (maybe thrift).
+
+### [Turbo Santa](https://github.com/turbo-santa/turbo-santa-common)
+
+A platform-independent GameBoy emulator.
+
+
+### [Wycheproof](https://github.com/google/wycheproof)
+
+Project Wycheproof tests crypto libraries against known attacks.
+
+
+### [XIOSim](https://github.com/s-kanev/XIOSim)
+
+XIOSim is a detailed user-mode microarchitectural simulator for the x86 architecture.
