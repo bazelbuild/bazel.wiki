@@ -22,10 +22,12 @@ We'll start with an empty bazel workspace - empty WORKSPACE and BUILD files. To 
     
     # We will use new CROSSTOOL file for our toolchain
     build:asmjs --crosstool_top=//toolchain:emscripten
+
     # Since emscripten can target both asmjs and web assembly,
     # we'll use --cpu as differentiator. We will not configure 
     # web assembly toolchain in this tutorial though.
     build:asmjs --cpu=asmjs
+
     # Bazel uses internal tools many of which are written in 
     # C++ (such as `process-wrapper`). Therefore we still need a sane
     # C++ toolchain for these tools.
