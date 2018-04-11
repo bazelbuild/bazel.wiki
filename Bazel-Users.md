@@ -99,6 +99,9 @@ PubRef is an emerging scientific publishing platform.  They use Bazel with [rule
 ### [Redfin](https://redfin.com/)
 Redfin is a next-generation real estate brokerage with full-service local agents. They use Bazel to build and deploy the website and various backend services.
 
+### [SpaceX](https://spacex.com)
+SpaceX uses Bazel to [build realtime systems](https://youtu.be/t_3bckhV_YI)
+
 ### [Stripe](https://stripe.com)
 <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Stripe_logo%2C_revised_2016.png/320px-Stripe_logo%2C_revised_2016.png" width="150" align="right">
 
