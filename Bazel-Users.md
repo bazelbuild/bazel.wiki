@@ -125,6 +125,11 @@ Vistar Media is an advertising platform that enables brands to reach consumers b
 
 Abseil is an open-source collection of C++ code (compliant to C++11) designed to augment the C++ standard library.
 
+### [Angular](https://angular.io)
+
+Angular is a popular web framework.
+Angular is [built with Bazel](https://github.com/angular/angular/blob/master/docs/BAZEL.md).
+
 ### [CallBuilder](https://github.com/google/CallBuilder)
 
 A Java code generator that allows you to create a builder by writing one function.
