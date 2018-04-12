@@ -130,6 +130,8 @@ Abseil is an open-source collection of C++ code (compliant to C++11) designed to
 
 ### [Angular](https://angular.io)
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Angular_full_color_logo.svg" width="120" align="right">
+
 Angular is a popular web framework.
 Angular is [built with Bazel](https://github.com/angular/angular/blob/master/docs/BAZEL.md).
 
