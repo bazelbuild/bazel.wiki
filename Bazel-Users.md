@@ -174,6 +174,9 @@ Gitiles is a simple repository browser for Git repositories, built on JGit.
 ### [GRPC](http://www.grpc.io)
 A language-and-platform-neutral remote procedure call system. (Bazel is a supported, although not primary, build system.)
 
+### [gVisor](https://github.com/google/gvisor)
+gVisor is a container runtime sandbox.
+
 ### [Guetzli](https://github.com/google/guetzli/)
 
 Guetzli is a JPEG encoder that aims for excellent compression density at high visual quality.
