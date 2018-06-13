@@ -12,7 +12,7 @@ See answer [on StackOverflow](http://stackoverflow.com/questions/42982735/how-to
 
 ### How to turn off sandboxing?
 
-Use the --spawn_strategy=standalone, --genrule_strategy=standalone, and/or --test_strategy=standalone flags.  E.g.,
+Use the --spawn_strategy=standalone, --genrule_strategy=standalone, and/or --strategy=TestRunner=standalone flags.  E.g.,
 
 ```
 bazel test --spawn_strategy=standalone //my-test
