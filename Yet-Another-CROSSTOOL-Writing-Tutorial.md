@@ -16,7 +16,7 @@ on a linux machine and we expect to get our application built using [emscripten]
 
 # Workspace
 
-We'll start with an empty bazel workspace - empty WORKSPACE and BUILD files. To be able to use `--config` likewe desire to, we need to add `.bazelrc`:
+We'll start with an empty bazel workspace - empty WORKSPACE and BUILD files. To be able to use `--config` like we desire to, we need to add `.bazelrc`:
 
     # .bazelrc
     
