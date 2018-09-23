@@ -235,6 +235,10 @@ PlaidML is a framework for making deep learning work everywhere.
 
 Roughtime is a project that aims to provide secure time synchronisation.
 
+### [Served](https://github.com/meltwater/served)
+
+Served is a C++ library for building high performance RESTful web servers.
+
 ### [Sonnet](https://github.com/deepmind/sonnet)
 
 Sonnet is a library built on top of TensorFlow for building complex neural networks.
