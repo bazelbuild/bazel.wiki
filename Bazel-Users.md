@@ -151,6 +151,10 @@ Dagger is a fully static, compile-time dependency injection framework for both J
 
 A customisable 3D platform for agent-based AI research.
 
+### [Drake](https://github.com/RobotLocomotion/drake)
+
+Drake is a C++ toolbox started at MIT and now led by the Toyota Research Institute. It is a collection of tools for analyzing the dynamics of our robots and building control systems for them, with a heavy emphasis on optimization-based design/analysis.
+
 ### [Envoy](https://github.com/lyft/envoy)
 
 C++ L7 proxy and communication bus
