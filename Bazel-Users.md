@@ -135,9 +135,17 @@ Abseil is an open-source collection of C++ code (compliant to C++11) designed to
 Angular is a popular web framework.
 Angular is [built with Bazel](https://github.com/angular/angular/blob/master/docs/BAZEL.md).
 
+### [brpc](https://github.com/brpc/brpc)
+
+An industrial-grade RPC framework used throughout Baidu, with 1,000,000+ instances(not counting clients) and thousands kinds of services, called "baidu-rpc" inside Baidu.
+
 ### [CallBuilder](https://github.com/google/CallBuilder)
 
 A Java code generator that allows you to create a builder by writing one function.
+
+### [CPPItertools](https://github.com/ryanhaining/cppitertools)
+
+C++ library providing range-based for loop add-ons inspired by the Python builtins and itertools library. Like itertools and the Python3 builtins, this library uses lazy evaluation wherever possible.
 
 ### [Copybara](https://github.com/google/copybara)
 
@@ -218,6 +226,10 @@ Top-level domain name registry service on Google App Engine.
 
 Grammars for programming languages are traditionally specified statically. They are hard to compose and reuse due to ambiguities that inevitably arise. PetitParser combines ideas from scannnerless parsing, parser combinators, parsing expression grammars and packrat parsers to model grammars and parsers
 as objects that can be reconfigured dynamically.
+
+### [PlaidML](https://github.com/plaidml/plaidml)
+
+PlaidML is a framework for making deep learning work everywhere.
 
 ### [Roughtime](https://roughtime.googlesource.com/roughtime)
 
