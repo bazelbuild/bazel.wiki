@@ -135,6 +135,10 @@ Abseil is an open-source collection of C++ code (compliant to C++11) designed to
 Angular is a popular web framework.
 Angular is [built with Bazel](https://github.com/angular/angular/blob/master/docs/BAZEL.md).
 
+### [Apollo](https://github.com/ApolloAuto/apollo)
+
+Apollo is a high performance, flexible architecture which accelerates the development, testing, and deployment of Autonomous Vehicles.
+
 ### [brpc](https://github.com/brpc/brpc)
 
 An industrial-grade RPC framework used throughout Baidu, with 1,000,000+ instances(not counting clients) and thousands kinds of services, called "baidu-rpc" inside Baidu.
