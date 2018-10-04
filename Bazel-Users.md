@@ -235,6 +235,11 @@ as objects that can be reconfigured dynamically.
 
 PlaidML is a framework for making deep learning work everywhere.
 
+### [Project V](https://www.v2ray.com/)
+
+<img src="https://www.v2ray.com/resources/v2ray_1024.png" width="100" align="right">
+Project V is a set of tools to help you build your own privacy network over internet.
+
 ### [Roughtime](https://roughtime.googlesource.com/roughtime)
 
 Roughtime is a project that aims to provide secure time synchronisation.
