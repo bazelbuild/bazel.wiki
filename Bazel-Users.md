@@ -240,6 +240,10 @@ PlaidML is a framework for making deep learning work everywhere.
 <img src="https://www.v2ray.com/resources/v2ray_1024.png" width="100" align="right">
 Project V is a set of tools to help you build your own privacy network over internet.
 
+### [Prysmatic Labs Ethereum 2.0 Implementation](https://github.com/prysmaticlabs/prysm)
+
+Prysm is a sharding client for Ethereum 2.0, a blockchain-based distributed computing platform.
+
 ### [Roughtime](https://roughtime.googlesource.com/roughtime)
 
 Roughtime is a project that aims to provide secure time synchronisation.
