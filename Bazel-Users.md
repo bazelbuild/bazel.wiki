@@ -282,3 +282,7 @@ Project Wycheproof tests crypto libraries against known attacks.
 ### [XIOSim](https://github.com/s-kanev/XIOSim)
 
 XIOSim is a detailed user-mode microarchitectural simulator for the x86 architecture.
+
+### [ZhihuDailyPurify](https://github.com/izzyleung/ZhihuDailyPurify)
+
+ZhihuDailyPurify is a light weight version of Zhihu Daily, a Chinese question-and-answer website.
