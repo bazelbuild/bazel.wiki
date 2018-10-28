@@ -201,7 +201,7 @@ Guetzli is a JPEG encoder that aims for excellent compression density at high vi
 
 A Java code generator that lets you write Prolog-style predicates and use them seamlessly from normal Java code.
 
-### [Heron](http://twitter.github.io/heron/)
+### [Heron](https://github.com/apache/incubator-heron)
 
 Heron is a realtime, distributed, fault-tolerant stream processing engine from Twitter.
 
