@@ -40,9 +40,19 @@ Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Dropbox_logo_2015.svg" width="150" align="right">
 At Dropbox, Bazel is a key component to our distributed build and test environment. We use Bazel to combine Typescript/Python/Go/C/Rust into reliable production releases.
 
+### [Engel & Völkers](https://www.engelvoelkers.com)
+
+Engel & Völkers AG is a privately owned German company that, via a series of franchised offices, provides services related to real estate transactions.
+
+> One of our internal project has seen a decrease of compilation time from 11 minutes to roughly 1 minute, this was an impressive achievement and we are currently working on bringing Bazel to more projects.
+([Experimenting with Google Cloud Build and Bazel](https://www.engelvoelkers.com/en/tech/engineering/software-engineering/experimenting-with-google-cloud-build-and-bazel/))
+
 ### [Etsy](https://www.etsy.com/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Etsy_logo_lg_rgb.png" width="150" align="right">
-Etsy uses Bazel to build and test its Java-based search platform. Bazel produces both packages for bare metal servers and repeatable Docker images.
+
+Etsy is an e-commerce website focused on handmade or vintage items and supplies, as well as unique factory-manufactured items.
+
+They use Bazel to build and test its Java-based search platform. Bazel produces both packages for bare metal servers and repeatable Docker images.
 
 ### [FINDMINE](http://www.findmine.com)
 <img src="https://www.findmine.com//static/assets/landpage/findmine-color-logo.png" width="150" align="right">
