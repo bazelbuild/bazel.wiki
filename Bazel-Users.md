@@ -199,6 +199,10 @@ Gerrit is a code review and project management tool for Git based projects.
 
 Gitiles is a simple repository browser for Git repositories, built on JGit.
 
+### [Grakn](https://github.com/graknlabs/grakn)
+
+Grakn (https://grakn.ai/) is the knowledge graph engine to organise complex networks of data and make it queryable.
+
 ### [GRPC](http://www.grpc.io)
 A language-and-platform-neutral remote procedure call system. (Bazel is a supported, although not primary, build system.)
 
