@@ -187,6 +187,10 @@ C++ L7 proxy and communication bus
 
 Catches common Java mistakes as compile-time errors. (Migration to Bazel is in progress.)
 
+### [Extensible Service Proxy](https://github.com/cloudendpoints/esp)
+
+Extensible Service Proxy, a.k.a. ESP is a proxy which enables API management capabilities for JSON/REST or gRPC API services. The current implementation is based on an NGINX HTTP reverse proxy server.
+
 ### [FFruit](https://gitlab.com/perezd/ffruit/)
 
 FFruit is a free & open source Android application to the popular service [Falling Fruit](https://fallingfruit.org).
