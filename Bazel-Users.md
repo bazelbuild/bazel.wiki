@@ -248,7 +248,7 @@ Top-level domain name registry service on Google App Engine.
 
 ### [ONOS : Open Network Operating System](https://github.com/opennetworkinglab/onos)
 
-<img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Logo_for_the_ONOS_open_source_project.png/175px-Logo_for_the_ONOS_open_source_project.png" width="80" align="right">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Logo_for_the_ONOS_open_source_project.png/175px-Logo_for_the_ONOS_open_source_project.png" width="120" align="right">
 ONOS is the only SDN controller platform that supports the transition from legacy “brown field” networks to SDN “green field” networks. This enables exciting new capabilities, and disruptive deployment and operational cost points for network operators.
 
 ### [PetitParser for Java](https://github.com/petitparser/java-petitparser)
