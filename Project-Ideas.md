@@ -2,6 +2,24 @@ This page list a few project ideas, but we are open to new proposals you might h
 
 _Note: All descriptions below assume some familiarity with Bazel. We encourage you to first read the documentation on our website ([bazel.build](https://bazel.build)) and try Bazel on a small project. Additionally, we collected a list of [easy to fix bugs](https://github.com/bazelbuild/bazel/labels/good%20first%20issue) that would make for a good first [contribution](https://bazel.build/contributing.html) to bazel!_
 
+# Ideas for Google Summer of Code 2019
+
+_Note: As of 2019-02-06, it is not yet known whether or not Bazel as an Organization will participate in GSoC 2019. We list the ideas in anticipation of getting a spot._
+
+## Sandboxing on Windows
+
+* **Description**: Bazel on Linux already supports various ways to run actions in a sandbox (`linux-sandbox`, `processwrapper-sandbox`). We want to support sandboxing on Windows too.
+
+    Design and implement a way to execute actions in a sandbox on Windows. Analyze pros and cons of various sandboxing approaches with regard to feasibility, performance, ease of implementation, how it compares to Linux-specific sandboxing approaches, how it supports long paths (longer than 259 characters), ability to prevent vs. detect disallowed file access, whether it sandboxes subprocesses created by the sandboxed process, etc.
+
+* **Related issue**: https://github.com/bazelbuild/bazel/issues/5136
+* **Knowledge prerequisite**: Experience with C/C++ and Windows API programming. Knowing Java is a plus, knowing [Detours](https://github.com/Microsoft/Detours) is a big plus.
+* **Mentor**: laszlocsomor (at google.com)
+
+---
+
+# Older ideas
+
 ## Code completion for .bzl files
 
 * **Description**: Standalone binary that provides code completion for [Skylark files](https://bazel.build/versions/master/docs/skylark/.html) (.bzl). Input of the binary is a .bzl file and a location. Output is a list of possible completions. The main use-case is to provide completions for editors and IDEs. You can find the code for AST, parser and evaluation [here](https://github.com/bazelbuild/bazel/tree/master/src/main/java/com/google/devtools/build/lib/syntax/). There is also a [standalone interpreter](https://github.com/bazelbuild/bazel/blob/master/src/main/java/com/google/devtools/skylark/Skylark.java) which is a good example of use of the API.
@@ -31,7 +49,7 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 
 * **Description**: Bazel has the API for integrating with IDEs (https://bazel.build/blog/2016/06/10/ide-support.html), and integration with some IDEs is already implemented (http://ij.bazel.build/, http://tulsi.bazel.build/, https://github.com/bazelbuild/e4b). But we need more! One commonly asked for integration is with Visual Studio, also Eclipse plugin needs some work.
 * **Knowledge prerequisite**: Familiarity with one IDE and its plugin model.
-* **Mentor**: dslomov (at google.com), dmarting (at google.com)
+* **Mentor**: dslomov (at google.com)
 
 ## Dynamic thread pool sizing
 
