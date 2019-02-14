@@ -16,6 +16,14 @@ _Note: As of 2019-02-06, it is not yet known whether or not Bazel as an Organiza
 * **Knowledge prerequisite**: Experience with C/C++ and Windows API programming. Knowing Java is a plus, knowing [Detours](https://github.com/Microsoft/Detours) is a big plus.
 * **Mentor**: laszlocsomor (at google.com)
 
+## Starlark language
+
+* **Description**: [Starlark](https://github.com/bazelbuild/starlark/) language was designed for Bazel. The language has now a specification, 3 implementations (in Java, in Go, in Rust), and is used outside Bazel.
+
+    The goal of this project is to ensure the different implementations are in sync. This includes creating a common test suite, identifying and resolving corner-cases, suggesting changes to the language specification. It would be useful to compare the performance of the implementations (to find performance issues) and improve the interpreter in Java.
+
+* **Useful knowledge**: good testing skills, experience with compilers, knowledge of Java (knowing some Go or Rust is a plus).
+
 ---
 
 # Older ideas
