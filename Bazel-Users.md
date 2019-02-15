@@ -100,6 +100,8 @@ Peloton Technology is an automated vehicle technology company that tackles truck
 
 Pinterest is the world’s catalog of ideas. They use Bazel to build various backend services (Java/C++) and the iOS application (Objective-C/C++).
 
+> We identified Bazel was the best fit for our goals to build a foundation for an order of magnitude improvement in performance, eliminate variability in build environments and adopt incrementally. As a result, we’re now shipping all our iOS releases using Bazel. [Developing fast & reliable iOS builds at PintereWt](https://medium.com/@Pinterest_Engineering/developing-fast-reliable-ios-builds-at-pinterest-part-one-cb1810407b92)
+
 <img src="https://pubref.org/images/pipeline-logo.png" width="75" align="right">
 
 ### [PubRef](https://pubref.org)
