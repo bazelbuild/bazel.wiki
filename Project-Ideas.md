@@ -22,7 +22,14 @@ _Note: As of 2019-02-06, it is not yet known whether or not Bazel as an Organiza
 
     The goal of this project is to ensure the different implementations are in sync. This includes creating a common test suite, identifying and resolving corner-cases, suggesting changes to the language specification. It would be useful to compare the performance of the implementations (to find performance issues) and improve the interpreter in Java.
 
-* **Useful knowledge**: good testing skills, experience with compilers, knowledge of Java (knowing some Go or Rust is a plus).
+* **Prerequisites**: good testing skills, experience with compilers, knowledge of Java (knowing some Go or Rust is a plus).
+* **Mentor**: laurentlb (at google.com)
+
+## Static type checker for Starlark
+
+* **Description**: [Starlark](https://github.com/bazelbuild/starlark/) language was designed for Bazel. The language uses a dynamic type system. However, it is possible to do (partial) type checking statically, in some cases. Static types can be useful for catching errors early as well as for refactoring, linter, code completion.
+* **Prerequisites**: experience with type systems and type inference, knowledge of Go.
+* **Mentors**: laurentlb, lpino (at google.com)
 
 ---
 
