@@ -289,10 +289,6 @@ Sonnet is a library built on top of TensorFlow for building complex neural netwo
 
 An open source software library for machine intelligence.
 
-### [Trunk](https://github.com/mzhaom/trunk)
-
-A collection of C++/Java opensource projects with BUILD files so they can be built with Bazel with out of box support for protobuf and grpc (maybe thrift).
-
 ### [Turbo Santa](https://github.com/turbo-santa/turbo-santa-common)
 
 A platform-independent GameBoy emulator.
