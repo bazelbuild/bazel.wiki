@@ -78,6 +78,10 @@ InteraXon is a thought-controlled computing firm that creates hardware and softw
 
 Improbable.io develops SpatialOS, a distributed operating system that enables creating huge simulations inhabited by millions of complex entities.
 
+### [Just](https://gojust.com/)
+
+Just is an enterprise financial technology company, headquartered in Norway, creating software solutions to transform how global corporate treasurers manage risk and liquidity. Their entire application stack is built with Bazel.
+
 ### [Makani](https://www.google.com/makani)
 Makani, now a Google subsidiary, develops energy kites and uses Bazel to build their software (including their embedded C++ software).
 
