@@ -1,1 +1,1 @@
-FUCK YOURSELF
+Go politely f* yourself for not providing documentation
