@@ -10,10 +10,12 @@ _Note: As of 2019-02-06, it is not yet known whether or not Bazel as an Organiza
 
 * **Description**: Bazel on Linux already supports various ways to run actions in a sandbox (`linux-sandbox`, `processwrapper-sandbox`). We want to support sandboxing on Windows too.
 
-    Design and implement a way to execute actions in a sandbox on Windows. Analyze pros and cons of various sandboxing approaches with regard to feasibility, performance, ease of implementation, how it compares to Linux-specific sandboxing approaches, how it supports long paths (longer than 259 characters), ability to prevent vs. detect disallowed file access, whether it sandboxes subprocesses created by the sandboxed process, etc.
+    Design and implement a way to execute actions in a sandbox on Windows, and integrate it with Bazel.
+
+    We recommend using Microsoft Build Accelerator's [example project](https://github.com/Microsoft/BuildXL/tree/master/Public/src/Demos/ReportAccesses) as the foundation.
 
 * **Related issue**: https://github.com/bazelbuild/bazel/issues/5136
-* **Knowledge prerequisite**: Experience with C/C++ and Windows API programming. Knowing Java is a plus, knowing [Detours](https://github.com/Microsoft/Detours) is a big plus.
+* **Knowledge prerequisite**: Experience with C/C++ and Windows API programming. Knowing Java is a plus, knowing [Detours](https://github.com/Microsoft/Detours) or the aforementioned [Microsoft Build Accelerator example project](https://github.com/Microsoft/BuildXL/tree/master/Public/src/Demos/ReportAccesses) and its inner workings is a big plus.
 * **Mentor**: laszlocsomor (at google.com)
 
 ## Starlark language
