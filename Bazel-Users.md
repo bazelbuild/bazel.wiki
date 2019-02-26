@@ -272,6 +272,10 @@ Project V is a set of tools to help you build your own privacy network over inte
 
 Prysm is a sharding client for Ethereum 2.0, a blockchain-based distributed computing platform.
 
+### [Ray](https://github.com/ray-project/ray)
+
+Ray is a flexible, high-performance distributed execution framework.
+
 ### [Resty](https://github.com/go-resty/resty)
 
 Resty is a Simple HTTP and REST client library for Go (inspired by Ruby rest-client).
