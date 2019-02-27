@@ -1,6 +1,15 @@
-This page list a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Please [get in touch with us](mailto:bazel-core@googlegroups.com)!
+This page is targeted mainly at [Google Summer of Code](https://summerofcode.withgoogle.com/) candidates, although it might contain interesting ideas to anyone willing to contribute to Bazel.
 
-_Note: All descriptions below assume some familiarity with Bazel. We encourage you to first read the documentation on our website ([bazel.build](https://bazel.build)) and try Bazel on a small project. Additionally, we collected a list of [easy to fix bugs](https://github.com/bazelbuild/bazel/labels/good%20first%20issue) that would make for a good first [contribution](https://bazel.build/contributing.html) to bazel!_
+# Process
+
+All descriptions below assume some familiarity with Bazel. We encourage you to first read the documentation on our website ([bazel.build](https://bazel.build)) and try Bazel on a small project. Additionally, we collected a list of [easy to fix bugs](https://github.com/bazelbuild/bazel/labels/good%20first%20issue) that would make for a good first [contribution](https://bazel.build/contributing.html) to Bazel!
+
+We expect many students to apply to Google Summer of Code 2019 with Bazel.
+Only one or two students will eventually be accepted. We will accept a
+student only if we are convinced they can contribute efficiently to the
+project. The best way to convince us is to start contributing now.
+
+This page list a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Please [get in touch with us](mailto:bazel-core@googlegroups.com)!
 
 # Ideas for Google Summer of Code 2019
 
