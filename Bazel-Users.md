@@ -33,6 +33,8 @@ Compass is a tech-driven real estate platform. With an elite team of real estate
 <img src="https://upload.wikimedia.org/wikipedia/en/0/09/Databricks_logo.png" width="100" align="right">
 Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 
+> The Databricks codebase is a Monorepo, containing the Scala code that powers most of our services, Javascript for front-end UI, Python for scripting, Jsonnet to configure our infrastructure, and much more [...] Even though our monorepo contains a million lines of Scala, working with code within is fast and snappy. ([Speedy Scala Builds with Bazel at Databricks](https://databricks.com/blog/2019/02/27/speedy-scala-builds-with-bazel-at-databricks.html))
+
 ### [Deep Silver FISHLABS](https://www.dsfishlabs.com)
 <img src="https://www.dsfishlabs.com/img/dsfl/header/dsfishlabs_logos_pic.png" width="150" align="right"> Deep Silver FISHLABS is a developer of high-end 3D games. They use Bazel with C++/Python/Go/C as a base for their internal build tooling and especially for baking and deploying all their 3D Assets.
 
