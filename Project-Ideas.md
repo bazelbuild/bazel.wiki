@@ -31,13 +31,15 @@ This page list a few project ideas, but we are open to new proposals you might h
 
 * **Description**: [Starlark](https://github.com/bazelbuild/starlark/) language was designed for Bazel. The language has now a specification, 3 implementations (in Java, in Go, in Rust), and is used outside Bazel.
 
-    The goal of this project is to ensure the different implementations are in sync. This includes creating a common test suite, identifying and resolving corner-cases, suggesting changes to the language specification. It would be useful to compare the performance of the implementations (to find performance issues) and improve the interpreter in Java.
+    The goal of this project is to ensure the [different implementations](https://github.com/bazelbuild/starlark/blob/master/users.md) are in sync. This includes creating a common test suite, identifying and resolving corner-cases, suggesting changes to the language specification. It would be useful to compare the performance of the implementations (to find performance issues) and improve the interpreter in Java.
 
 * **Prerequisites**: good testing skills, experience with compilers, knowledge of Java (knowing some Go or Rust is a plus).
+* **Getting started**: Get familiar with the Starlark language, and its implementations. File bugs, find issues in the specification.
 * **Mentor**: laurentlb (at google.com)
 
 ## Static type checker for Starlark
 
 * **Description**: [Starlark](https://github.com/bazelbuild/starlark/) language was designed for Bazel. The language uses a dynamic type system. However, it is possible to do (partial) type checking statically, in some cases. Static types can be useful for catching errors early as well as for refactoring, linter, code completion.
 * **Prerequisites**: experience with type systems and type inference, knowledge of Go.
+* **Getting started**: [Buildifier](https://github.com/bazelbuild/buildtools) already contains a Starlark parser and linter. You can first get familiar with Buildifier code base, and its AST representation.
 * **Mentors**: laurentlb, lpino (at google.com)
