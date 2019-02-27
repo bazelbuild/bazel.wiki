@@ -41,7 +41,7 @@ _Note: As of 2019-02-06, some of these ideas may be out-of-date. We still leave 
 
 ## Code completion for .bzl files
 
-* **Description**: Standalone binary that provides code completion for [Skylark files](https://bazel.build/versions/master/docs/skylark/.html) (.bzl). Input of the binary is a .bzl file and a location. Output is a list of possible completions. The main use-case is to provide completions for editors and IDEs. You can find the code for AST, parser and evaluation [here](https://github.com/bazelbuild/bazel/tree/master/src/main/java/com/google/devtools/build/lib/syntax/). There is also a [standalone interpreter](https://github.com/bazelbuild/bazel/blob/master/src/main/java/com/google/devtools/skylark/Skylark.java) which is a good example of use of the API.
+* **Description**: Standalone binary that provides code completion for [Skylark files](https://docs.bazel.build/versions/master/skylark/language.html) (.bzl). Input of the binary is a .bzl file and a location. Output is a list of possible completions. The main use-case is to provide completions for editors and IDEs. You can find the code for AST, parser and evaluation [here](https://github.com/bazelbuild/bazel/tree/master/src/main/java/com/google/devtools/build/lib/syntax/). There is also a [standalone interpreter](https://github.com/bazelbuild/bazel/blob/master/src/main/java/com/google/devtools/starlark/Starlark.java) which is a good example of use of the API.
 * **Knowledge prerequisite**: Experience with Java. Some knowledge of Python is a plus. Some familiarity with the concept of [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 * **Mentor**: laurentlb (at google.com)
 
