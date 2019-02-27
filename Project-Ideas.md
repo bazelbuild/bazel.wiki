@@ -4,7 +4,7 @@ _Note: All descriptions below assume some familiarity with Bazel. We encourage y
 
 # Ideas for Google Summer of Code 2019
 
-_Note: As of 2019-02-06, it is not yet known whether or not Bazel as an Organization will participate in GSoC 2019. We list the ideas in anticipation of getting a spot._
+
 
 ## Sandboxing on Windows
 
