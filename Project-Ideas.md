@@ -9,7 +9,7 @@ Only one or two students will eventually be accepted. We will accept a
 student only if we are convinced they can contribute efficiently to the
 project. The best way to convince us is to start contributing now.
 
-This page lists a few project ideas, but we are open to new proposals you might have. Do you have an awesome idea you want to implement for Bazel? Send us an email to bazel-dev@googlegroups.com with the subject "GSoC 2019 project idea".
+This page lists a few project ideas, but we are open to new proposals too. Do you have an awesome idea you want to implement for Bazel? Send us an email to bazel-dev@googlegroups.com with the subject "GSoC 2019 project idea", and describe your idea -- what it is, why it's important, how you plan to tackle it.
 
 # Project ideas
 
