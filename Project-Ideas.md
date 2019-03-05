@@ -9,7 +9,9 @@ Only one or two students will eventually be accepted. We will accept a
 student only if we are convinced they can contribute efficiently to the
 project. The best way to convince us is to start contributing now.
 
-This page lists a few project ideas, but we are open to new proposals too. Do you have an awesome idea you want to implement for Bazel? Send us an email to bazel-dev@googlegroups.com with the subject "GSoC 2019 project idea", and describe your idea -- what it is, why it's important, how you plan to tackle it.
+This page lists a few project ideas, but we are open to new ideas too. Do you have an awesome idea you want to implement for Bazel? Send us an email to bazel-dev@googlegroups.com with the subject "GSoC 2019 project idea", and describe your idea -- what it is, why it's important, how you plan to tackle it, important details about it -- so we can discuss the idea.
+
+Remember that you have to submit the final proposal to the Google Summer of Code site -- this, along with much more information, is described on [the Google Summer of Code FAQ](https://developers.google.com/open-source/gsoc/faq).
 
 # Project ideas
 
