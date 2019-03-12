@@ -95,6 +95,11 @@ Meetup is an online social networking portal that facilitates offline group meet
 The Meetup engineering team contributes to [rules_scala](https://github.com/bazelbuild/rules_scala) and is the maintainer of [rules_avro](https://github.com/meetup/rules_avro) and [rules_openapi](https://github.com/meetup/rules_openapi).
 
 
+### [Nvidia](https://www.nvidia.com/)
+
+> At Nvidia we have been using dazel(docker bazel) for python to work around some of bazel's python short comings. Everything else runs in normal bazel(Mostly Go/Scala/C++/Cuda) ([source](https://twitter.com/rwhitcomb/status/1080887723433447424))
+
+
 ### [Peloton Technology](http://www.peloton-tech.com)
 
 Peloton Technology is an automated vehicle technology company that tackles truck accidents and fuel use. They use Bazel to _enable reliable builds for automotive safety systems_.
