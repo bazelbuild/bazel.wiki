@@ -1,5 +1,7 @@
 *Using Bazel? Feel free to add your project or company to this page and [on StackShare](https://stackshare.io/bazel)*
 
+This page lists projects and companies that are known to use Bazel. This does not constitute an endorsement.
+
 ## Companies using Bazel
 
 ### [Asana](https://asana.com)
@@ -83,6 +85,10 @@ Improbable.io develops SpatialOS, a distributed operating system that enables cr
 ### [Just](https://gojust.com/)
 
 Just is an enterprise financial technology company, headquartered in Norway, creating software solutions to transform how global corporate treasurers manage risk and liquidity. Their entire application stack is built with Bazel.
+
+### [Lyft](https://www.lyft.com/)
+
+Lyft is using Bazel for their iOS Apps ([source](https://twitter.com/SmileyKeith/status/1116486751806033920)).
 
 ### [Makani](https://www.google.com/makani)
 Makani, now a Google subsidiary, develops energy kites and uses Bazel to build their software (including their embedded C++ software).
