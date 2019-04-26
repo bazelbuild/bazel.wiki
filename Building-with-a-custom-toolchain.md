@@ -1,1 +1,1 @@
-https://github.com/bazelbuild/bazel/wiki/Building-with-a-custom-toolchain/581fe11cea8396ce125c879db9160d8368a5957e
+This tutorial was moved to [bazel.build](https://docs.bazel.build/versions/master/tutorial/cc-toolchain-config.html) \o/ :)
