@@ -58,6 +58,13 @@ Etsy is an e-commerce website focused on handmade or vintage items and supplies,
 
 They use Bazel to build and test its Java-based search platform. Bazel produces both packages for bare metal servers and repeatable Docker images.
 
+### [Evertz.io](https://www.evertz.io/)
+
+Evertz.io is a multi-tenant, serverless SaaS platform for offering cost effective, multi-regional services worldwide to the Broadcast Media Industry, created by [Evertz Microsystems](https://en.wikipedia.org/wiki/Evertz_Microsystems).
+
+The website is fully built and deployed with an Angular and Bazel workflow ([source](https://twitter.com/MattMackay/status/1113947685508341762)).
+
+
 ### [FINDMINE](http://www.findmine.com)
 <img src="https://www.findmine.com//static/assets/landpage/findmine-color-logo.png" width="150" align="right">
 FINDMINE is a automation technology for the retail industry that uses machine learning to scale the currently manual and tedious process of product curation. We use Bazel to mechanize our entire python package building, testing, and deployment process.
