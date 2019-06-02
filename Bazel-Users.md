@@ -75,7 +75,11 @@ Bazel was designed to be able to scale to Google's needs and meet Google's requi
 
 ### [Huawei](http://www.huawei.com/)
 
-Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a maven-built project into bazel-built one. More and more projects will use bazel in recent future.
+Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a Maven-built project into Bazel-built one. More and more projects will use Bazel in recent future.
+
+### [Kitty Hawk Corporation](https://kittyhawk.aero/)
+
+The Kitty Hawk Corporation is an American aircraft manufacturer producing electric aircraft. They use Bazel with Haskell and Scala rules.
 
 ### [LingoChamp](https://www.liulishuo.com/en)
 <img src="https://avatars2.githubusercontent.com/u/7429349?s=100&v=4" width="100" align="right">
