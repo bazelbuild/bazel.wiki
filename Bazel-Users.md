@@ -320,6 +320,10 @@ Served is a C++ library for building high performance RESTful web servers.
 
 Sonnet is a library built on top of TensorFlow for building complex neural networks.
 
+### [Tink](https://github.com/google/tink)
+
+Tink is a multi-language, cross-platform, open source library that provides cryptographic APIs that are secure, easy to use correctly, and hard(er) to misuse.
+
 ### [TensorFlow](http://tensorflow.org)
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/TensorFlowLogo.png" width="150" align="right">
 
