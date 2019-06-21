@@ -324,6 +324,10 @@ Served is a C++ library for building high performance RESTful web servers.
 
 Sonnet is a library built on top of TensorFlow for building complex neural networks.
 
+### [Sorbet](https://github.com/sorbet/sorbet)
+
+Sorbet is a fast, powerful type checker for a subset of Ruby. It scales to codebases with millions of lines of code and can be adopted incrementally.
+
 ### [Tink](https://github.com/google/tink)
 
 Tink is a multi-language, cross-platform, open source library that provides cryptographic APIs that are secure, easy to use correctly, and hard(er) to misuse.
