@@ -75,7 +75,7 @@ Bazel was designed to be able to scale to Google's needs and meet Google's requi
 
 ### [GRAKN.AI](https://grakn.ai)
 <img src="http://grakn.ai/assets/img/grakn-logo-name.png" alt="GRAKN AI Logo" width="150" align="right">
-Grakn is a database technology that serves as the knowledge-base foundation to intelligent systems. Grakn allows intelligent systems to interpret complex datasets as a single body of knowledge that can be logically reasoned over. Bazel enables the @graknlabs team to build a highly-orchestrated CI and distribution pipeline that manages multiple repositories of multiple languages, and deploys to numerous platforms seamlessly.
+Grakn is a database technology that serves as the knowledge-base foundation to intelligent systems. Grakn allows intelligent systems to interpret complex datasets as a single body of knowledge that can be logically reasoned over. Bazel enables the [@graknlabs](https://github.com/graknlabs) team to build a highly-orchestrated CI and distribution pipeline that manages multiple repositories of multiple languages, and deploys to numerous platforms seamlessly.
 
 ### [Huawei](http://www.huawei.com/)
 
