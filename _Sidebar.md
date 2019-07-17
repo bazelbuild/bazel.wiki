@@ -1,7 +1,8 @@
 **Wiki**
 
 * [[Who is using Bazel?|Bazel Users]]
-* [[Project Ideas]]
+* [[FAQ]]
+* [[Developer FAQ]]
 
 **Website**
 
