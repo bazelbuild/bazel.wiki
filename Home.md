@@ -8,5 +8,6 @@ If your project is using Bazel, please consider updating the [Bazel Users](https
 ## For Developers
 
 * [Contributing to Bazel](https://bazel.build/contributing.html)
-* [[Community-Project-Ideas]]
-* [[DeveloperFAQ]]
+* [[Community Project Ideas]]
+* [Summer of Code Ideas](https://github.com/bazelbuild/bazel/wiki/Project-Ideas)
+* [[Developer FAQ]]
