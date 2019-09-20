@@ -82,7 +82,7 @@ Grakn is a database technology that serves as the knowledge-base foundation to i
 Huawei Technologies is using Bazel in about 30 projects, they are java/scala/go projects, except for go projects, others originally were built by maven. We write a simple tool to translate a Maven-built project into Bazel-built one. More and more projects will use Bazel in recent future.
 
 ### [IMC Trading](https://imc.com)
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/IMC_Logo.svg" width="150", align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/IMC_Logo.svg" width="150" align="right">
 IMC is a global proprietary trading firm and market maker headquarted in
 Amsterdam. We are using Bazel to continuously build and test our
 Java/C++/Python/SystemVerilog projects.
