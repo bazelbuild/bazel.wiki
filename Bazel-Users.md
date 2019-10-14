@@ -27,7 +27,7 @@ Ascend is a Palo Alto startup that offers solutions for large data sets analysis
 Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went](https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
 
 ### [CarGurus](https://www.cargurus.com)
-<img src="https://storage.googleapis.com/mps-storage/mnarinsky/bazel/CarGurus.png" width="150" align="right">
+<img src="https://www.cargurus.com/gfx/reskin/logos/logo_CarGurus.svg" width="150" align="right">
 
 CarGurus is on a mission to build the world's most trusted and transparent automotive marketplace and uses Bazel to build their polyglot monorepo.
 
