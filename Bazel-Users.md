@@ -43,7 +43,7 @@ Databricks provides cloud-based integrated workspaces based on Apache Spark™.
 > The Databricks codebase is a Monorepo, containing the Scala code that powers most of our services, Javascript for front-end UI, Python for scripting, Jsonnet to configure our infrastructure, and much more [...] Even though our monorepo contains a million lines of Scala, working with code within is fast and snappy. ([Speedy Scala Builds with Bazel at Databricks](https://databricks.com/blog/2019/02/27/speedy-scala-builds-with-bazel-at-databricks.html))
 
 ### [Deep Silver FISHLABS](https://www.dsfishlabs.com)
-<img src="https://www.dsfishlabs.com/img/dsfl/header/dsfishlabs_logos_pic.png" width="150" align="right"> Deep Silver FISHLABS is a developer of high-end 3D games. They use Bazel with C++/Python/Go/C as a base for their internal build tooling and especially for baking and deploying all their 3D Assets.
+Deep Silver FISHLABS is a developer of high-end 3D games. They use Bazel with C++/Python/Go/C as a base for their internal build tooling and especially for baking and deploying all their 3D Assets.
 
 ### [Dropbox](https://www.dropbox.com/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Dropbox_logo_2015.svg" width="150" align="right">
@@ -71,7 +71,7 @@ The website is fully built and deployed with an Angular and Bazel workflow ([sou
 
 
 ### [FINDMINE](http://www.findmine.com)
-<img src="https://www.findmine.com//static/assets/landpage/findmine-color-logo.png" width="150" align="right">
+<img src="https://www.findmine.com/static/assets/landpage/findmine-color-logo.png" width="150" align="right">
 FINDMINE is a automation technology for the retail industry that uses machine learning to scale the currently manual and tedious process of product curation. We use Bazel to mechanize our entire python package building, testing, and deployment process.
 
 ### [Google](https://google.com)
@@ -145,8 +145,6 @@ Pinterest is the world’s catalog of ideas. They use Bazel to build various bac
 
 > We identified Bazel was the best fit for our goals to build a foundation for an order of magnitude improvement in performance, eliminate variability in build environments and adopt incrementally. As a result, we’re now shipping all our iOS releases using Bazel. [Developing fast & reliable iOS builds at PintereWt](https://medium.com/@Pinterest_Engineering/developing-fast-reliable-ios-builds-at-pinterest-part-one-cb1810407b92)
 
-<img src="https://pubref.org/images/pipeline-logo.png" width="75" align="right">
-
 ### [PubRef](https://pubref.org)
 
 PubRef is an emerging scientific publishing platform.  They use Bazel with [rules_closure](https://github.com/bazelbuild/rules_closure) to build the frontend, native java rules to build the main backend, [rules_go](https://github.com/bazelbuild/rules_go), [rules_node](https://github.com/pubref/rules_node), and [rules_kotlin](https://github.com/pubref/rules_kotlin) to build assorted backend services.  [rules_protobuf](https://github.com/pubref/rules_protobuf) is used to assist with gRPC-based communication between backend services.  PubRef.org is based in Boulder, CO.  
@@ -162,7 +160,7 @@ Redfin is a next-generation real estate brokerage with full-service local agents
 Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
 
 ### [Two Sigma](https://www.twosigma.com/)
-<img src="https://upload.wikimedia.org/wikipedia/en/5/54/2_sigma_logo.png" width="150" align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Two_Sigma_logo.svg/2880px-Two_Sigma_logo.svg.png" width="150" align="right">
 
 Two Sigma is a New York-headquartered technology company dedicated to finding value in the world’s data.
 
