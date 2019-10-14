@@ -145,7 +145,7 @@ Pinterest is the world’s catalog of ideas. They use Bazel to build various bac
 
 > We identified Bazel was the best fit for our goals to build a foundation for an order of magnitude improvement in performance, eliminate variability in build environments and adopt incrementally. As a result, we’re now shipping all our iOS releases using Bazel. [Developing fast & reliable iOS builds at PintereWt](https://medium.com/@Pinterest_Engineering/developing-fast-reliable-ios-builds-at-pinterest-part-one-cb1810407b92)
 
-### [PubRef](https://pubref.org)
+### [PubRef](https://github.com/pubref)
 
 PubRef is an emerging scientific publishing platform.  They use Bazel with [rules_closure](https://github.com/bazelbuild/rules_closure) to build the frontend, native java rules to build the main backend, [rules_go](https://github.com/bazelbuild/rules_go), [rules_node](https://github.com/pubref/rules_node), and [rules_kotlin](https://github.com/pubref/rules_kotlin) to build assorted backend services.  [rules_protobuf](https://github.com/pubref/rules_protobuf) is used to assist with gRPC-based communication between backend services.  PubRef.org is based in Boulder, CO.  
 
