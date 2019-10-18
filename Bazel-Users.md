@@ -159,6 +159,13 @@ Redfin is a next-generation real estate brokerage with full-service local agents
 
 Stripe provides mobile payment solutions.  They are the main maintainers of the [Bazel Scala rules](https://github.com/bazelbuild/rules_scala).
 
+### [Tink](https://tink.com/)
+<img src="https://cdn.tink.se/tink-logos/LOW/Tink_Black.png" width="150" align="right">
+
+Tink is a european fintech, building the best way to connect to banks across Europe.
+
+They are using Bazel to build their backend services from a polyglot monorepo. Engineers at Tink are organizing the [bazel build //stockholm/...](https://www.meetup.com/BazelSTHLM/) meetup group.
+
 ### [Two Sigma](https://www.twosigma.com/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Two_Sigma_logo.svg/2880px-Two_Sigma_logo.svg.png" width="150" align="right">
 
