@@ -226,6 +226,10 @@ Copybara is a tool for transforming and moving code between repositories.
 
 Dagger is a fully static, compile-time dependency injection framework for both Java and Android.
 
+### [DAML](https://github.com/digital-asset/daml)
+
+DAML is a smart contract language for building future-proof distributed applications on a safe, privacy-aware runtime.
+
 ### [Deepmind Lab](https://github.com/deepmind/lab)
 
 A customisable 3D platform for agent-based AI research.
