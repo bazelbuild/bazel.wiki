@@ -210,6 +210,10 @@ Apollo is a high performance, flexible architecture which accelerates the develo
 
 An industrial-grade RPC framework used throughout Baidu, with 1,000,000+ instances(not counting clients) and thousands kinds of services, called "baidu-rpc" inside Baidu.
 
+### [cert-manager](https://github.com/jetstack/cert-manager)
+
+cert-manager is a Kubernetes add-on to automate the management and issuance of TLS certificates from various issuing sources. It will ensure certificates are valid and up to date periodically, and attempt to renew certificates at an appropriate time before expiry.
+
 ### [CallBuilder](https://github.com/google/CallBuilder)
 
 A Java code generator that allows you to create a builder by writing one function.
