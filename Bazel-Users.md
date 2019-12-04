@@ -188,6 +188,9 @@ Uber Advanced Technologies Group is focused on autonomous vehicle efforts at Ube
 ### [Vistar Media](http://vistarmedia.com)
 Vistar Media is an advertising platform that enables brands to reach consumers based on their behavior in the physical world. Their engineering team is primarily based out of Philadelphia and is using Bazel for builds, deploys, to speed up testing, and to consolidate repositories written with a variety of different technologies.
 
+### [VMware](https://www.vmware.com/)
+VMware uses Bazel to produce deterministic, reliable builds while developing innovative products for their customers.
+
 ### [Wix](https://www.wix.com/)
 
 Wix is a cloud-based web development platform. Their backend uses Java and Scala code. They use remote execution with Google Cloud Build.
