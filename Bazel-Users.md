@@ -26,6 +26,11 @@ Ascend is a Palo Alto startup that offers solutions for large data sets analysis
 
 Braintree, a PayPal subsidiary, develops payment solutions for websites and applications. They use Bazel for parts of their internal build and Paul Gross even posted a [nice piece about how their switch to Bazel went](https://www.pgrs.net/2015/09/01/migrating-from-gradle-to-bazel/).
 
+### [Canva](https://www.canva.com/)
+<img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Canva_Logo.png" width="90" align="right">
+
+Canva leverages Bazel to manage it's large polyglot codebase, which includes Java, Typescript, Scala, Python, and more. Migration to Bazel has delivered significant developer and compute infrastructure efficiencies, for example 5-6x decreases in average CI build times, and it continues to become the foundation of fast, reproducible, and standardised software builds at the company.
+
 ### [CarGurus](https://www.cargurus.com)
 <img src="https://www.cargurus.com/gfx/reskin/logos/logo_CarGurus.svg" width="150" align="right">
 
