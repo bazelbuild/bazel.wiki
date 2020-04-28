@@ -126,6 +126,11 @@ Improbable.io develops SpatialOS, a distributed operating system that enables cr
 
 Just is an enterprise financial technology company, headquartered in Norway, creating software solutions to transform how global corporate treasurers manage risk and liquidity. Their entire application stack is built with Bazel.
 
+### [Line](https://line.me/)
+
+Line provides an app for instant communications, which is the most popular messaging application in Japan.
+They use Bazel on their codebase consisting of about 60% Swift and 40% C/C++/Objective-C/Objective-C++ ([source](https://twitter.com/thi_dt/status/1253334262020886532)).
+
 ### [Lyft](https://www.lyft.com/)
 
 Lyft is using Bazel for their iOS Apps ([source](https://twitter.com/SmileyKeith/status/1116486751806033920)).
