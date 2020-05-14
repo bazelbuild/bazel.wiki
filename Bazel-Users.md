@@ -106,6 +106,12 @@ IMC is a global proprietary trading firm and market maker headquarted in
 Amsterdam. We are using Bazel to continuously build and test our
 Java/C++/Python/SystemVerilog projects.
 
+### [Jupiter](https://jupiter.co/)
+
+Jupiter is a company that provides delivery of groceries and household essentials every week.
+
+They use Bazel in their backend code, specifically to compile protos and Kotlin to JVM binaries, using remote caching. ([source](https://starship.jupiter.co/jupiter-stack/))
+
 ### [Kitty Hawk Corporation](https://kittyhawk.aero/)
 
 The Kitty Hawk Corporation is an American aircraft manufacturer producing electric aircraft. They use Bazel with Haskell and Scala rules.
