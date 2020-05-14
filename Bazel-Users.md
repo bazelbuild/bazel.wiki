@@ -205,6 +205,10 @@ Twitter has made the decision to migrate from Pants to Bazel as their primary bu
 
 Two Sigma is a New York-headquartered technology company dedicated to finding value in the world’s data.
 
+### [Uber](https://www.uber.com)
+
+Uber is a ride-hailing company. With 900 active developers, Uber’s Go monorepo is likely one of the largest Go repositories using Bazel. See the article [Building Uber’s Go Monorepo with Bazel](https://eng.uber.com/go-monorepo-bazel/) to learn more about their experience.
+
 ### [Uber Advanced Technologies Group](https://www.uber.com/info/atg/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Uber_logo.svg/220px-Uber_logo.svg.png" width="150" align="right">
 
