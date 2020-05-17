@@ -4,6 +4,12 @@ This page lists projects and companies that are known to use Bazel. This does no
 
 ## Companies using Bazel
 
+### [Adobe](https://www.adobe.com/)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Adobe_logo_and_wordmark_%282017%29.svg/440px-Adobe_logo_and_wordmark_%282017%29.svg.png" width="150" align="right">
+
+Adobe has released Bazel [rules](https://github.com/adobe/rules_gitops) for continuous, GitOps driven Kubernetes deployments.
+
 ### [Asana](https://asana.com)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Asana_logo.svg/256px-Asana_logo.svg.png" width="100" align="right">
