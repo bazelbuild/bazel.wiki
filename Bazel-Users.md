@@ -400,6 +400,10 @@ Resty is a Simple HTTP and REST client library for Go (inspired by Ruby rest-cli
 
 Roughtime is a project that aims to provide secure time synchronisation.
 
+### [Selenium](https://github.com/SeleniumHQ/selenium)
+
+Selenium is a portable framework for testing web applications.
+
 ### [Served](https://github.com/meltwater/served)
 
 Served is a C++ library for building high performance RESTful web servers.
