@@ -404,6 +404,10 @@ Roughtime is a project that aims to provide secure time synchronisation.
 
 Selenium is a portable framework for testing web applications.
 
+### [Semantic](https://github.com/github/semantic)
+
+Semantic is a Haskell library and command line tool for parsing, analyzing, and comparing source code. It is developed by GitHub (and used for example for the code navigation).
+
 ### [Served](https://github.com/meltwater/served)
 
 Served is a C++ library for building high performance RESTful web servers.
