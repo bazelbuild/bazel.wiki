@@ -143,6 +143,8 @@ Just is an enterprise financial technology company, headquartered in Norway, cre
 Line provides an app for instant communications, which is the most popular messaging application in Japan.
 They use Bazel on their codebase consisting of about 60% Swift and 40% C/C++/Objective-C/Objective-C++ ([source](https://twitter.com/thi_dt/status/1253334262020886532)).
 
+> After switching to Bazel, we were able to achieve a huge improvement in the build times. This brought a significant improvement in the turn-around time during a QA period. Distributing a new build to our testers no longer means another hour waiting for building and testing. ([Improving Build Performance of LINE for iOS with Bazel](https://engineering.linecorp.com/en/blog/improving-build-performance-line-ios-bazel/))
+
 ### [Lyft](https://www.lyft.com/)
 
 Lyft is using Bazel for their iOS Apps ([source](https://twitter.com/SmileyKeith/status/1116486751806033920)).
