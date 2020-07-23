@@ -89,10 +89,13 @@ Evertz.io is a multi-tenant, serverless SaaS platform for offering cost effectiv
 
 The website is fully built and deployed with an Angular and Bazel workflow ([source](https://twitter.com/MattMackay/status/1113947685508341762)).
 
-
 ### [FINDMINE](http://www.findmine.com)
 <img src="https://www.findmine.com/static/assets/landpage/findmine-color-logo.png" width="150" align="right">
 FINDMINE is a automation technology for the retail industry that uses machine learning to scale the currently manual and tedious process of product curation. We use Bazel to mechanize our entire python package building, testing, and deployment process.
+
+### [Flexport](https://www.flexport.com/)
+
+Flexport is a tech-enabled global freight forwarder; our mission is to make global trade easier for everyone. At Flexport, we use Bazel to build/test our Java/Javascript services and client libraries and to generate Java and Ruby code from protobuf definitions.
 
 ### [Google](https://google.com)
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="150" align="right">
