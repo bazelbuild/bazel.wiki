@@ -96,6 +96,7 @@ FINDMINE is a automation technology for the retail industry that uses machine le
 ### [Flexport](https://www.flexport.com/)
 
 Flexport is a tech-enabled global freight forwarder; our mission is to make global trade easier for everyone. At Flexport, we use Bazel to build/test our Java/Javascript services and client libraries and to generate Java and Ruby code from protobuf definitions.
+[Read about how we run individual JUnit 5 tests in isolation with Bazel.](https://flexport.engineering/connecting-bazel-and-junit5-by-transforming-arguments-46440c6ea068)
 
 ### [Google](https://google.com)
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" width="150" align="right">
