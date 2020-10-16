@@ -354,7 +354,7 @@ Heron is a realtime, distributed, fault-tolerant stream processing engine from T
 
 JGit is a lightweight, pure Java library implementing the Git version control system.
 
-### [Jsonnet](http://google.github.io/jsonnet/doc/)
+### [Jsonnet](https://jsonnet.org/)
 
 An elegant, formally-specified config generation language for JSON. (Bazel is a supported build system.)
 
