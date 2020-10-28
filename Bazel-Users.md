@@ -4,6 +4,12 @@ This page lists projects and companies that are known to use Bazel. This does no
 
 ## Companies using Bazel
 
+### [acqio](https://acqio.com.br)
+
+<!-- img src="https://github.com/bazelbuild/bazel/wiki/acqio_logo.svg" width="150" align="right" -->
+
+Acqio is a Fintech that provides payment products and services for small and medium merchants. Acqio has a handful of monorepos and uses Bazel along with Kubernetes to deliver fast and reliable microservices.
+
 ### [Adobe](https://www.adobe.com/)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Adobe_logo_and_wordmark_%282017%29.svg/440px-Adobe_logo_and_wordmark_%282017%29.svg.png" width="150" align="right">
