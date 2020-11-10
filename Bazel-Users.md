@@ -1,4 +1,4 @@
-*Using Bazel? Send an email to bazel-core@googlegroups.com to get added to the list. Feel free to also add your company [on StackShare](https://stackshare.io/bazel)*
+*Using Bazel? Send an email to product@bazel.build to get added to the list. Feel free to also add your company [on StackShare](https://stackshare.io/bazel)*
 
 This page lists projects and companies that are known to use Bazel. This does not constitute an endorsement.
 
