@@ -424,6 +424,10 @@ Semantic is a Haskell library and command line tool for parsing, analyzing, and 
 
 Served is a C++ library for building high performance RESTful web servers.
 
+### [Snap](https://www.snap.com/en-US/)
+
+Snap, the developper of Snapchat messaging app, has migrated from Buck to Bazel in 2020 ([source](https://twitter.com/wew/status/1326957862816509953)).
+
 ### [Sonnet](https://github.com/deepmind/sonnet)
 
 Sonnet is a library built on top of TensorFlow for building complex neural networks.
