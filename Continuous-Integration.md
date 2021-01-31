@@ -1,3 +1,0 @@
-Bazel runs CI on [BuildKite](https://buildkite.com/bazel)
-
-... more to come ...
