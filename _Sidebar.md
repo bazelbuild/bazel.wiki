@@ -1,9 +1,3 @@
-**Wiki**
-
-* [[Who is using Bazel?|Bazel Users]]
-* [[FAQ]]
-* [[Developer FAQ]]
-
 **Website**
 
 * [Docs](https://docs.bazel.build)
