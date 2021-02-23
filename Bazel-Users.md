@@ -1,1 +1,0 @@
-See [Who's using Bazel](https://bazel.build/users.html)
