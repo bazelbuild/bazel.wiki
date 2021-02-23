@@ -1,4 +1,6 @@
-## Welcome to the Bazel wiki! 
+## This Wiki is obsolete
+
+See [bazel.build](https://bazel.build) for up-to-date information.
 
 ## For Developers
 
